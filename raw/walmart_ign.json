@@ -1,0 +1,24 @@
+{
+  "_source": "IGN, 'Walmart Drops a Whole Bunch of New Games to Just $30', updated Nov 23, 2026. Walmart pages bot-walled live checks; DK Bananza Digital page showed 'out of stock' on Nov 27, 2026.",
+  "_article": "https://www.ign.com/articles/walmart-drops-a-whole-bunch-ps5-and-switch-2-games-to-just-30-for-a-limited-time-black-friday-2026",
+  "items": [
+    {"title": "Donkey Kong Bananza - Nintendo Switch 2 (Digital)", "format": "digital", "price": 30.00, "regPrice": 69.99,
+     "url": "https://www.walmart.com/ip/Donkey-Kong-Bananza-Nintendo-Switch-2-Digital/16378200850",
+     "img": "https://assets-prd.ignimgs.com/2026/11/23/donkey-kong-bananza-nintendo-switch-2-digital-1698e3d9-8e15-4a15-aafb-8a354e6441f2-5cc78bc83d216a90b7861a8356810f46-1795428661269.avif?width=440&format=jpg&auto=webp&quality=80",
+     "inStock": false, "note": "Showed out of stock when checked Nov 27"},
+    {"title": "Super Mario Party Jamboree + Jamboree TV - Nintendo Switch 2 (Digital)", "format": "digital", "price": 30.00, "regPrice": 79.99,
+     "url": "https://www.walmart.com/ip/Super-Mario-Party-Jamboree-Jamboree-TV-Nintendo-Switch-2-Digital/17237253548",
+     "img": "https://assets-prd.ignimgs.com/2026/11/23/super-mario-party-jamboree-jamboree-tv-nintendo-switch-2-digital-2d7e0ecb-91ea-4b05-aed4-1e9e0a742492-ce3e0bbb983c5b725a96728b0178c4e2-1795429777369.avif?width=440&format=jpg&auto=webp&quality=80"},
+    {"title": "Kirby Air Riders - Nintendo Switch 2 (Digital)", "format": "digital", "price": 30.00, "regPrice": 69.99,
+     "url": "https://www.walmart.com/ip/Kirby-Air-Riders-Nintendo-Switch-2-Digital/17897973753",
+     "img": "https://assets-prd.ignimgs.com/2026/11/23/kirby-air-riders-nintendo-switch-2-digital-32cce7ef-ae2e-4d77-b6e1-c40517c88630-af60a2e3c5273ee536724354d45fe4f4-1795429160713.avif?width=440&format=jpg&auto=webp&quality=80"},
+    {"title": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV", "format": "physical", "price": 30.00, "regPrice": 79.99,
+     "url": "https://www.walmart.com/ip/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-U-S-Version/15920303652",
+     "img": "https://assets-prd.ignimgs.com/2026/11/23/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-u-s-version-167ad2f0-71d0-4d9a-a4bc-851d2d276f4f-a3e634b65c652a4a08617db6587d9d15-1795430245763.avif?width=440&format=jpg&auto=webp&quality=80",
+     "note": "IGN: physical copies may sell out; check the Walmart app for a separate allocation"},
+    {"title": "Kirby Air Riders - Nintendo Switch 2", "format": "physical", "price": 30.00, "regPrice": 69.99,
+     "url": "https://www.walmart.com/ip/Kirby-Air-Riders/17687303818",
+     "img": "https://assets-prd.ignimgs.com/2026/11/23/kirby-air-riders-6ae7ab82-91d6-48e1-bafe-9102ed27aab5-9525b4a6c624c94e35ac3e9679b817a3-1795430476137.avif?width=440&format=jpg&auto=webp&quality=80",
+     "note": "IGN: limited quantity, was 55% claimed on Nov 23"}
+  ]
+}

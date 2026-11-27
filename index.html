@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch 2 Deal Finder</title>
+<style>
+:root{
+  --bg:#0e1015; --panel:#151821; --card:#1a1e28; --card2:#212634; --border:#2a3040; --text:#e9ecf3; --muted:#98a1b3;
+  --accent:#e60012; --accent2:#ff3b47; --good:#22c55e; --good-bg:rgba(34,197,94,.12); --warn:#f59e0b;
+  --digital:#3b82f6; --digital-bg:rgba(59,130,246,.15); --physical:#f59e0b; --physical-bg:rgba(245,158,11,.15);
+  --both:#a855f7; --both-bg:rgba(168,85,247,.16); --shadow:0 8px 30px rgba(0,0,0,.35); --img:#f4f5f7;
+  --amazon:#ff9900; --walmart:#0071dc; --nintendo:#e60012;
+}
+[data-theme=light]{
+  --bg:#f4f5f8; --panel:#ffffff; --card:#ffffff; --card2:#f1f3f7; --border:#e1e4ea; --text:#141821; --muted:#5d6678;
+  --good-bg:rgba(34,197,94,.12); --shadow:0 6px 22px rgba(20,24,33,.08);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{padding:0 clamp(12px,2.2vw,40px)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.hbar{display:flex;align-items:center;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:18px;white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:15px;box-shadow:0 4px 14px rgba(230,0,18,.4)}
+.logo small{display:block;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:0}
+.search{flex:1;max-width:620px;position:relative}
+.search input{width:100%;height:40px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);padding:0 14px 0 38px;font-size:15px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:12px;top:11px;opacity:.6}
+nav.tabs{display:flex;gap:4px;margin-left:auto}
+.tab{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;text-decoration:none;color:var(--muted);font-weight:600;white-space:nowrap}
+.tab:hover{background:var(--card2);color:var(--text)}
+.tab.on{background:var(--card2);color:var(--text)}
+.cartpill{background:var(--accent);color:#fff!important}
+.cartpill:hover,.tab.cartpill.on{background:var(--accent2);color:#fff}
+.cartpill .n{background:#fff;color:var(--accent);border-radius:999px;padding:0 7px;font-size:12px;font-weight:800}
+.iconbtn{width:38px;height:38px;border-radius:10px;border:1px solid var(--border);background:var(--panel);display:grid;place-items:center;cursor:pointer;flex:none}
+/* ---------- layout ---------- */
+.browse{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;padding-top:22px;padding-bottom:60px}
+aside.filters{position:sticky;top:86px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding-right:6px}
+.fgroup{border-bottom:1px solid var(--border);padding:14px 0}
+.fgroup:first-child{padding-top:0}
+.fgroup h4{margin:0 0 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.chk{display:flex;align-items:center;gap:9px;padding:5px 0;cursor:pointer;user-select:none}
+.chk input{accent-color:var(--accent);width:16px;height:16px;margin:0}
+.chk .c{margin-left:auto;color:var(--muted);font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--border);background:var(--panel);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip .c{color:var(--muted);font-size:11px;margin-left:3px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.on .c{color:#ffd6d9}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.seg button{border:1px solid var(--border);background:var(--panel);border-radius:10px;padding:8px 6px;cursor:pointer;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+.seg button.on{outline:2px solid var(--accent);outline-offset:-1px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.rangeval{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.linkbtn{background:none;border:0;color:var(--accent2);cursor:pointer;padding:0;font-weight:600}
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar h1{margin:0;font-size:24px;letter-spacing:-.02em}
+.toolbar .count{color:var(--muted)}
+.toolbar .sp{flex:1}
+select{height:38px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--text);padding:0 10px;font:inherit}
+.active-filters{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 14px}
+.af{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:999px;padding:3px 6px 3px 11px;font-size:13px}
+.af button{border:0;background:var(--border);width:18px;height:18px;border-radius:50%;cursor:pointer;line-height:1;font-size:12px}
+.mobile-only{display:none!important}
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+.thumb{aspect-ratio:1/1;background:var(--img);display:grid;place-items:center;position:relative;overflow:hidden}
+.thumb::before{content:"";position:absolute;inset:-20px;background:var(--bgimg,none) center/cover;filter:blur(22px) saturate(1.2);opacity:.55}
+.thumb img{width:100%;height:100%;object-fit:contain;position:relative}
+.thumb .ph{position:relative}
+.thumb .ph{font-weight:800;color:#999;font-size:13px;padding:20px;text-align:center}
+.disc{z-index:1;position:absolute;top:10px;left:10px;background:var(--accent);color:#fff;font-weight:800;font-size:13px;border-radius:8px;padding:3px 8px}
+.fmt{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:7px;padding:3px 8px;white-space:nowrap;border:1px solid transparent}
+.fmt.digital{background:var(--digital-bg);color:var(--digital);border-color:color-mix(in srgb,var(--digital) 40%,transparent)}
+.fmt.physical{background:var(--physical-bg);color:var(--physical);border-color:color-mix(in srgb,var(--physical) 40%,transparent)}
+.fmt.both{background:var(--both-bg);color:var(--both);border-color:color-mix(in srgb,var(--both) 40%,transparent)}
+.thumb .fmt{z-index:1;position:absolute;top:10px;right:10px;backdrop-filter:blur(6px);background:color-mix(in srgb,var(--card) 82%,transparent)}
+.cbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cname{font-weight:700;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.cgenre{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rets{display:flex;gap:5px;flex-wrap:wrap}
+.ret{font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;border:1px solid var(--border);white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.ret i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:22px;letter-spacing:-.02em}
+.price s{color:var(--muted);font-size:13px}
+.price .at{color:var(--muted);font-size:12px;width:100%}
+.cfoot{margin-top:auto;display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:10px;padding:8px 13px;font-weight:700;font-size:14px;border:1px solid var(--border);background:var(--card2);cursor:pointer;text-decoration:none;white-space:nowrap;flex:none}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent2)}
+.btn.ghost{background:transparent}
+.btn.good{background:var(--good-bg);border-color:color-mix(in srgb,var(--good) 50%,transparent);color:var(--good)}
+.btn.sm{padding:6px 10px;font-size:13px;border-radius:9px}
+.btn.wide{flex:1}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.cmpnote{font-size:12px;color:var(--muted)}
+.cmpnote b{color:var(--good)}
+.empty{padding:60px 20px;text-align:center;color:var(--muted);border:1px dashed var(--border);border-radius:16px}
+/* ---------- detail ---------- */
+.detail{padding-top:22px;padding-bottom:70px}
+.crumb{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-weight:600;margin-bottom:16px;cursor:pointer;background:none;border:0;padding:0}
+.crumb:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:minmax(260px,420px) minmax(0,1fr);gap:32px;align-items:start}
+.hero .thumb{border-radius:18px;border:1px solid var(--border)}
+.hero h1{margin:0 0 10px;font-size:clamp(24px,3vw,36px);letter-spacing:-.03em;line-height:1.1}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:14px;margin:12px 0}
+.meta b{color:var(--text);font-weight:600}
+.desc{color:var(--muted);max-width:75ch}
+.avail{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.availbox{border:1px solid var(--border);background:var(--card);border-radius:14px;padding:12px 14px;min-width:200px;flex:1}
+.availbox h5{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.availbox .big{font-size:22px;font-weight:800}
+.availbox .sub{font-size:13px;color:var(--muted)}
+.availbox.best{border-color:color-mix(in srgb,var(--good) 55%,transparent);background:var(--good-bg)}
+.availbox.na{opacity:.55}
+h2.sec{font-size:19px;margin:34px 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.tablewrap{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
+table.offers{width:100%;border-collapse:collapse}
+.offers th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:12px 14px;background:var(--card2);font-weight:700}
+.offers td{padding:14px;border-top:1px solid var(--border);vertical-align:middle}
+.offers tr.bestrow td{background:var(--good-bg)}
+.offers .lst{font-size:13px;color:var(--muted);max-width:420px;overflow-wrap:anywhere}
+.offers .pr{font-size:20px;font-weight:800;white-space:nowrap}
+.offers .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;white-space:nowrap;display:inline-block}
+.tag.best{background:var(--good);color:#04210f}
+.tag.oos{background:rgba(239,68,68,.15);color:#ef4444}
+.tag.ref{background:var(--card2);color:var(--muted);border:1px solid var(--border)}
+.tag.ends{background:var(--physical-bg);color:var(--physical)}
+.note{font-size:12px;color:var(--muted);margin-top:4px}
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.bar{display:grid;grid-template-columns:180px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:13px}
+.bar .track{height:12px;background:var(--card2);border-radius:999px;overflow:hidden}
+.bar .fill{height:100%;border-radius:999px}
+.bar .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .v{text-align:right;font-weight:700}
+.offer-cards{display:none}
+/* ---------- compare ---------- */
+table.cmp{width:100%;border-collapse:collapse}
+.cmp th{position:sticky;top:64px;background:var(--card2);z-index:2;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:12px 14px}
+.cmp td{padding:12px 14px;border-top:1px solid var(--border);vertical-align:top}
+.cmp tr{cursor:pointer}
+.cmp tr:hover td{background:var(--card2)}
+.cmp .gname{display:flex;gap:12px;align-items:center;font-weight:700;min-width:220px}
+.cmp .gname img{width:48px;height:48px;object-fit:contain;background:var(--img);border-radius:8px;flex:none}
+.cell{display:flex;flex-direction:column;gap:5px}
+.po{display:flex;align-items:center;gap:7px;white-space:nowrap;padding:3px 6px;border-radius:8px}
+.po b{font-size:15px}
+.po.best{background:var(--good-bg);outline:1px solid color-mix(in srgb,var(--good) 45%,transparent)}
+.po.best b{color:var(--good)}
+.dash{color:var(--muted)}
+.save{color:var(--good);font-weight:800;white-space:nowrap}
+/* ---------- cart ---------- */
+.cartpage{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;padding-top:22px;padding-bottom:70px;align-items:start}
+.rgroup{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:18px;overflow:hidden}
+.rgroup>header{position:static;display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--card2);border-bottom:1px solid var(--border);backdrop-filter:none}
+.rgroup>header .sub{margin-left:auto;font-weight:800}
+.citem{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;padding:14px 16px;border-top:1px solid var(--border);align-items:center}
+.citem:first-of-type{border-top:0}
+.citem img{width:76px;height:76px;object-fit:contain;background:var(--img);border-radius:10px;cursor:pointer}
+.citem .nm{font-weight:700;cursor:pointer}
+.citem .nm:hover{text-decoration:underline}
+.citem .lst{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.citem .right{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.citem .right b{font-size:19px}
+.hint{font-size:12.5px;border-radius:9px;padding:6px 9px;margin-top:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hint.cheaper{background:var(--good-bg);color:var(--good)}
+.hint.dupe{background:var(--physical-bg);color:var(--physical)}
+.summary{position:sticky;top:86px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.summary h3{margin:0 0 12px}
+.srow{display:flex;justify-content:space-between;padding:6px 0;color:var(--muted)}
+.srow b{color:var(--text)}
+.srow.total{border-top:1px solid var(--border);margin-top:8px;padding-top:12px;font-size:20px;color:var(--text);font-weight:800}
+.srow.savings b{color:var(--good)}
+.summary .btn{width:100%;margin-top:10px}
+.fine{font-size:12px;color:var(--muted);margin-top:12px}
+/* ---------- misc ---------- */
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:12px 14px 12px 18px;border-radius:12px;font-weight:600;display:flex;gap:12px;align-items:center;opacity:0;pointer-events:none;transition:.2s;z-index:60;box-shadow:var(--shadow);max-width:calc(100vw - 24px)}
+.toast.show{opacity:1;transform:translateX(-50%);pointer-events:auto}
+.toast button{background:transparent;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);color:var(--bg);border-radius:8px;padding:5px 10px;cursor:pointer;font-weight:700}
+.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted)}
+footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted);font-size:13px}
+footer a{color:var(--muted)}
+footer ul{margin:6px 0 0;padding-left:18px}
+.banner{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--muted);margin-bottom:16px}
+.banner b{color:var(--text)}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40}
+/* ---------- responsive ---------- */
+@media (min-width:2100px){ .grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))} .browse{grid-template-columns:320px minmax(0,1fr)} }
+@media (max-width:1024px){ .cartpage{grid-template-columns:minmax(0,1fr)} .summary{position:static} }
+@media (max-width:900px){
+  .browse{grid-template-columns:minmax(0,1fr)}
+  aside.filters{position:fixed;inset:auto 0 0 0;top:auto;max-height:82vh;background:var(--panel);z-index:50;border-radius:18px 18px 0 0;padding:18px 18px 30px;transform:translateY(105%);transition:transform .25s;box-shadow:var(--shadow)}
+  aside.filters.open{transform:none}
+  .mobile-only{display:inline-flex!important}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero .thumb{max-width:360px}
+  table.offers{display:none}
+  .offer-cards{display:flex;flex-direction:column}
+  .oc{padding:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px}
+  .oc:first-child{border-top:0}
+  .oc.bestrow{background:var(--good-bg)}
+  .bar{grid-template-columns:110px minmax(0,1fr) 60px}
+  .search{display:none}
+  table.cmp thead{display:none}
+  table.cmp, .cmp tbody, .cmp tr, .cmp td{display:block;width:100%}
+  .cmp tr{border-top:1px solid var(--border);padding:8px 0}
+  .cmp tr:first-child{border-top:0}
+  .cmp td{border:0;padding:6px 14px;display:flex;gap:10px;align-items:flex-start}
+  .cmp td[data-label]::before{content:attr(data-label);flex:none;width:96px;font-size:12px;color:var(--muted);font-weight:700;padding-top:5px}
+  .cmp td.nod{display:none}
+  .cmp .gname{min-width:0}
+  .search.mob{display:block;max-width:none;margin:0 0 14px}
+}
+@media (max-width:640px){
+  .tab .lbl{display:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .price b{font-size:18px}
+  .cfoot .btn.wide span{display:none}
+  .citem{grid-template-columns:56px minmax(0,1fr)}
+  .citem img{width:56px;height:56px}
+  .citem .right{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center}
+  .logo small{display:none}
+  .logo>span:last-child{display:none}
+  .hbar{gap:8px}
+  .tab{padding:8px 10px}
+  nav.tabs{min-width:0}
+}
+@media (min-width:901px){ .search.mob{display:none} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#/"><span class="mark">S2</span><span>Switch 2 Deal Finder<small>Black Friday 2026 · Amazon · Walmart · Nintendo eShop</small></span></a>
+    <div class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search Switch 2 deals…" autocomplete="off"></div>
+    <nav class="tabs">
+      <a class="tab" data-route="browse" href="#/"><span>🎮</span><span class="lbl">Browse</span></a>
+      <a class="tab" data-route="compare" href="#/compare"><span>⚖️</span><span class="lbl">Compare</span></a>
+      <a class="tab cartpill" data-route="cart" href="#/cart"><span>Cart</span><span class="lbl" id="cartSub">$0.00</span><span class="n" id="cartN">0</span></a>
+    </nav>
+    <button class="iconbtn" id="themeBtn" title="Toggle light/dark">◐</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="wrap" id="foot"></footer>
+<div class="toast" id="toast"><span id="toastMsg"></span><button id="toastAct"></button></div>
+
+<script>
+"use strict";
+const RET = {
+  "Amazon": {color:"var(--amazon)", short:"Amazon"},
+  "Walmart": {color:"var(--walmart)", short:"Walmart"},
+  "Nintendo eShop": {color:"var(--nintendo)", short:"eShop"},
+};
+const RET_ORDER = ["Amazon","Walmart","Nintendo eShop"];
+const KIND_LABEL = {game:"Games & bundles", upgrade:"Switch 2 upgrade packs", dlc:"DLC & add-ons"};
+const DEFAULT_FILTERS = {q:"", genres:[], retailers:[], format:"any", kinds:["game","upgrade"], maxPrice:null, minDisc:0, saleOnly:false, inStock:false, multi:false, sort:"disc"};
+let DATA = null, GAMES = [], BYID = {}, OFFER = {};
+let F = loadFilters();
+let cart = loadCart();
+let lastBrowseScroll = 0;
+
+/* ---------- utils ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd = n => n == null ? "—" : "$" + n.toFixed(2);
+const disc = o => o.regPrice && o.regPrice > o.price ? Math.round((1 - o.price / o.regPrice) * 100) : 0;
+const saving = o => o.regPrice && o.regPrice > o.price ? o.regPrice - o.price : 0;
+function loadFilters(){ try { return {...DEFAULT_FILTERS, ...JSON.parse(sessionStorage.getItem("s2f") || "{}")}; } catch { return {...DEFAULT_FILTERS}; } }
+function saveFilters(){ sessionStorage.setItem("s2f", JSON.stringify(F)); }
+function loadCart(){ try { return JSON.parse(localStorage.getItem("s2cart") || "[]"); } catch { return []; } }
+function saveCart(){ localStorage.setItem("s2cart", JSON.stringify(cart)); updateCartPill(); }
+function fmtBadge(kind){
+  const ic = {digital:"☁︎", physical:"▣", both:"☁︎+▣"}[kind];
+  const tx = {digital:"Digital", physical:"Physical", both:"Digital + Physical"}[kind];
+  return `<span class="fmt ${kind}" title="${tx}">${ic} ${tx}</span>`;
+}
+function fmtOf(formats){ return formats.has("digital") && formats.has("physical") ? "both" : formats.has("physical") ? "physical" : "digital"; }
+function retChip(r){ return `<span class="ret"><i style="background:${RET[r].color}"></i>${esc(RET[r].short)}</span>`; }
+function img(src, alt){ return src ? `<img loading="lazy" src="${esc(src)}" alt="${esc(alt)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:this.alt}))">` : `<div class="ph">${esc(alt)}</div>`; }
+function thumbBg(src){ return src ? `--bgimg:url('${esc(src).replace(/'/g, "%27")}')` : ""; }
+function daysLeft(iso){ if(!iso) return null; const d = Math.ceil((new Date(iso) - Date.now()) / 864e5); return d; }
+function toast(msg, actLabel, act){
+  const t = $("#toast"); $("#toastMsg").textContent = msg; const b = $("#toastAct");
+  b.hidden = !actLabel; b.textContent = actLabel || ""; b.onclick = () => { t.classList.remove("show"); act && act(); };
+  t.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 4200);
+}
+
+/* ---------- data prep ---------- */
+function prep(d){
+  DATA = d; GAMES = d.games; BYID = {}; OFFER = {};
+  for (const g of GAMES){
+    BYID[g.id] = g;
+    for (const o of g.offers){ o.gid = g.id; o.disc = disc(o); o.save = saving(o); o.ref = !o.regPrice; OFFER[o.id] = o; }
+    g.offers.sort((a,b) => a.price - b.price);
+    g.formats = new Set(g.offers.map(o => o.format));
+    g.retailers = new Set(g.offers.map(o => o.retailer));
+    g.fmt = fmtOf(g.formats);
+    g.search = (g.name + " " + g.offers.map(o => o.title).join(" ") + " " + (g.publisher || "") + " " + g.genres.join(" ")).toLowerCase();
+  }
+  cart = cart.filter(id => OFFER[id]);
+}
+function offerPasses(o){
+  if (F.retailers.length && !F.retailers.includes(o.retailer)) return false;
+  if (F.saleOnly && !o.disc) return false;
+  if (F.inStock && !o.inStock) return false;
+  return true;
+}
+function visibleGames(){
+  const q = F.q.trim().toLowerCase();
+  const out = [];
+  for (const g of GAMES){
+    if (!F.kinds.includes(g.kind)) continue;
+    if (q && !q.split(/\s+/).every(w => g.search.includes(w))) continue;
+    if (F.genres.length && !g.genres.some(x => F.genres.includes(x))) continue;
+    const offs = g.offers.filter(offerPasses);
+    if (!offs.length) continue;
+    const fm = new Set(offs.map(o => o.format));
+    if (F.format === "digital" && !fm.has("digital")) continue;
+    if (F.format === "physical" && !fm.has("physical")) continue;
+    if (F.format === "both" && !(fm.has("digital") && fm.has("physical"))) continue;
+    let pool = offs;
+    if (F.format === "digital") pool = offs.filter(o => o.format === "digital");
+    if (F.format === "physical") pool = offs.filter(o => o.format === "physical");
+    const inst = pool.filter(o => o.inStock);
+    const best = (inst.length ? inst : pool)[0];
+    const maxDisc = Math.max(...pool.map(o => o.disc));
+    if (F.maxPrice != null && best.price > F.maxPrice) continue;
+    if (F.minDisc && maxDisc < F.minDisc) continue;
+    if (F.multi && new Set(offs.map(o => o.retailer)).size < 2) continue;
+    out.push({g, offs, pool, best, maxDisc});
+  }
+  const S = {
+    disc: (a,b) => b.maxDisc - a.maxDisc || a.best.price - b.best.price,
+    low: (a,b) => a.best.price - b.best.price,
+    high: (a,b) => b.best.price - a.best.price,
+    save: (a,b) => Math.max(...b.pool.map(o=>o.save)) - Math.max(...a.pool.map(o=>o.save)),
+    name: (a,b) => a.g.name.localeCompare(b.g.name),
+    rets: (a,b) => b.g.retailers.size - a.g.retailers.size || b.maxDisc - a.maxDisc,
+    ends: (a,b) => (Math.min(...a.pool.map(o=>daysLeft(o.saleEnds) ?? 999))) - (Math.min(...b.pool.map(o=>daysLeft(o.saleEnds) ?? 999))),
+  };
+  out.sort(S[F.sort] || S.disc);
+  return out;
+}
+
+/* ---------- cart ---------- */
+function inCart(id){ return cart.includes(id); }
+function addToCart(id){
+  if (inCart(id)) return;
+  const o = OFFER[id]; cart.push(id); saveCart();
+  const others = cart.filter(x => x !== id && OFFER[x].gid === o.gid);
+  toast(others.length ? `Added. Heads up: ${BYID[o.gid].name} is already in your cart from ${OFFER[others[0]].retailer}` : `Added ${BYID[o.gid].name} (${o.retailer}, ${usd(o.price)})`, "View cart", () => location.hash = "#/cart");
+  rerender();
+}
+function removeFromCart(id, silent){
+  const i = cart.indexOf(id); if (i < 0) return;
+  cart.splice(i, 1); saveCart();
+  if (!silent) toast(`Removed ${BYID[OFFER[id].gid].name}`, "Undo", () => { cart.splice(i, 0, id); saveCart(); rerender(); });
+  rerender();
+}
+function swapInCart(fromId, toId){
+  const i = cart.indexOf(fromId); if (i < 0) return;
+  cart[i] = toId; saveCart();
+  toast(`Swapped to ${OFFER[toId].retailer} (${usd(OFFER[toId].price)})`, "Undo", () => { cart[cart.indexOf(toId)] = fromId; saveCart(); rerender(); });
+  rerender();
+}
+function cartTotals(){
+  let sub = 0, reg = 0;
+  for (const id of cart){ const o = OFFER[id]; sub += o.price; reg += o.regPrice || o.price; }
+  return {sub, reg, save: reg - sub};
+}
+function updateCartPill(){
+  if (!DATA) return;
+  const t = cartTotals();
+  $("#cartN").textContent = cart.length; $("#cartSub").textContent = usd(t.sub);
+}
+function cartBtn(o, cls = ""){
+  if (!o.inStock) return `<button class="btn ${cls}" disabled title="Out of stock">Out of stock</button>`;
+  return inCart(o.id)
+    ? `<button class="btn good ${cls}" data-act="uncart" data-id="${esc(o.id)}" title="Remove from cart">✓ In cart</button>`
+    : `<button class="btn primary ${cls}" data-act="cart" data-id="${esc(o.id)}">＋ Add to cart</button>`;
+}
+function viewBtn(o, cls = ""){
+  return `<a class="btn ${cls}" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer" title="Opens ${esc(o.retailer)} in a new tab">View on ${esc(o.retailer)} ↗</a>`;
+}
+
+/* ---------- views ---------- */
+function viewBrowse(){
+  const vis = visibleGames();
+  const all = GAMES.filter(g => F.kinds.includes(g.kind));
+  const cnt = (pred) => all.filter(pred).length;
+  const genres = [...new Set(GAMES.flatMap(g => g.genres))].sort((a,b) => (a==="Other") - (b==="Other") || a.localeCompare(b));
+  const prices = GAMES.flatMap(g => g.offers.map(o => o.price));
+  const maxP = Math.ceil(Math.max(...prices) / 5) * 5;
+  const curMax = F.maxPrice ?? maxP;
+  const chips = [];
+  if (F.q) chips.push(["q", `“${F.q}”`]);
+  F.genres.forEach(x => chips.push(["genre:" + x, x]));
+  F.retailers.forEach(x => chips.push(["ret:" + x, x]));
+  if (F.format !== "any") chips.push(["format", {digital:"Digital", physical:"Physical", both:"Digital + Physical"}[F.format]]);
+  if (F.maxPrice != null) chips.push(["maxPrice", "≤ " + usd(F.maxPrice)]);
+  if (F.minDisc) chips.push(["minDisc", F.minDisc + "%+ off"]);
+  if (F.saleOnly) chips.push(["saleOnly", "On sale only"]);
+  if (F.inStock) chips.push(["inStock", "In stock"]);
+  if (F.multi) chips.push(["multi", "2+ retailers"]);
+  const nFilters = chips.length;
+  return `
+  <div class="wrap browse">
+    <aside class="filters" id="filters">
+      <div class="fgroup" style="display:flex;justify-content:space-between;align-items:center">
+        <h4 style="margin:0">Filters</h4>
+        <span><button class="linkbtn" data-act="reset">Reset all</button> <button class="btn sm mobile-only" data-act="closeFilters">Done</button></span>
+      </div>
+      <div class="fgroup"><h4>Format</h4>
+        <div class="seg">
+          ${[["any","All"],["digital","☁︎ Digital"],["physical","▣ Physical"],["both","Both"]].map(([k,l]) => `<button data-act="format" data-v="${k}" class="${F.format===k?"on":""}" title="${k==="both"?"Games you can get either digitally or physically":""}">${l}</button>`).join("")}
+        </div>
+        <div class="note" style="margin-top:8px">“Both” = sold as a digital download <i>and</i> a physical cartridge somewhere in these deals.</div>
+      </div>
+      <div class="fgroup"><h4>Genre</h4>
+        <div class="chips">${genres.map(x => `<button class="chip ${F.genres.includes(x)?"on":""}" data-act="genre" data-v="${esc(x)}">${esc(x)}<span class="c">${cnt(g => g.genres.includes(x))}</span></button>`).join("")}</div>
+      </div>
+      <div class="fgroup"><h4>Retailer</h4>
+        ${RET_ORDER.map(r => `<label class="chk"><input type="checkbox" data-act="ret" data-v="${esc(r)}" ${F.retailers.includes(r)?"checked":""}><i style="width:9px;height:9px;border-radius:50%;background:${RET[r].color}"></i>${esc(r)}<span class="c">${cnt(g => g.retailers.has(r))}</span></label>`).join("")}
+      </div>
+      <div class="fgroup"><h4>Type</h4>
+        ${Object.entries(KIND_LABEL).map(([k,l]) => `<label class="chk"><input type="checkbox" data-act="kind" data-v="${k}" ${F.kinds.includes(k)?"checked":""}>${l}<span class="c">${GAMES.filter(g=>g.kind===k).length}</span></label>`).join("")}
+      </div>
+      <div class="fgroup"><h4>Max price</h4>
+        <input type="range" min="0" max="${maxP}" step="1" value="${curMax}" data-act="maxPrice" data-max="${maxP}">
+        <div class="rangeval"><span>$0</span><b id="maxPriceLbl">${F.maxPrice==null?"Any":usd(F.maxPrice)}</b><span>${usd(maxP)}</span></div>
+      </div>
+      <div class="fgroup"><h4>Minimum discount</h4>
+        <div class="chips">${[0,20,30,50,70].map(v => `<button class="chip ${F.minDisc===v?"on":""}" data-act="minDisc" data-v="${v}">${v?v+"%+":"Any"}</button>`).join("")}</div>
+      </div>
+      <div class="fgroup"><h4>More</h4>
+        <label class="chk"><input type="checkbox" data-act="toggle" data-v="saleOnly" ${F.saleOnly?"checked":""}>On sale only <span class="c" title="Hides regular-price listings shown for comparison">ⓘ</span></label>
+        <label class="chk"><input type="checkbox" data-act="toggle" data-v="inStock" ${F.inStock?"checked":""}>In stock only</label>
+        <label class="chk"><input type="checkbox" data-act="toggle" data-v="multi" ${F.multi?"checked":""}>Sold by 2+ retailers</label>
+      </div>
+    </aside>
+    <section>
+      <div class="search mob"><input id="q2" type="search" placeholder="Search Switch 2 deals…" value="${esc(F.q)}" style="width:100%;height:42px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);padding:0 14px;font-size:15px"></div>
+      <div class="toolbar">
+        <h1>Switch 2 deals</h1><span class="count">${vis.length} of ${GAMES.length} products</span>
+        <span class="sp"></span>
+        <button class="btn mobile-only" data-act="openFilters">Filters${nFilters?` (${nFilters})`:""}</button>
+        <select data-act="sort" aria-label="Sort">
+          ${[["disc","Biggest % off"],["save","Biggest $ savings"],["low","Price: low to high"],["high","Price: high to low"],["rets","Most retailers"],["ends","Sale ending soon"],["name","Name A–Z"]].map(([k,l]) => `<option value="${k}" ${F.sort===k?"selected":""}>${l}</option>`).join("")}
+        </select>
+      </div>
+      ${chips.length ? `<div class="active-filters">${chips.map(([k,l]) => `<span class="af">${esc(l)}<button data-act="clearChip" data-v="${esc(k)}" aria-label="Remove">×</button></span>`).join("")}</div>` : ""}
+      <div class="banner"><span class="legend">${fmtBadge("digital")} download code / eShop ${fmtBadge("physical")} cartridge or game-key card ${fmtBadge("both")} you can pick either</span></div>
+      ${vis.length ? `<div class="grid">${vis.map(cardHTML).join("")}</div>` : `<div class="empty">No deals match these filters.<br><br><button class="btn" data-act="reset">Reset filters</button></div>`}
+    </section>
+  </div>`;
+}
+function cardHTML({g, offs, pool, best, maxDisc}){
+  const fm = fmtOf(new Set(offs.map(o => o.format)));
+  const rets = RET_ORDER.filter(r => offs.some(o => o.retailer === r));
+  const nR = new Set(offs.map(o => o.retailer)).size;
+  const worst = Math.max(...offs.map(o => o.price));
+  const kindTag = g.kind === "upgrade" ? "Upgrade pack · " : g.kind === "dlc" ? "DLC · " : "";
+  return `<article class="card" data-act="open" data-id="${esc(g.id)}" tabindex="0">
+    <div class="thumb" style="${thumbBg(g.img)}">${img(g.img, g.name)}${best.disc ? `<span class="disc">-${best.disc}%</span>` : ""}${fmtBadge(fm)}</div>
+    <div class="cbody">
+      <div class="cname" title="${esc(g.name)}">${esc(g.name)}</div>
+      <div class="cgenre">${esc(kindTag + g.genres.join(" · "))}</div>
+      <div class="rets">${rets.map(retChip).join("")}</div>
+      <div class="price"><b>${usd(best.price)}</b>${best.regPrice ? `<s>${usd(best.regPrice)}</s>` : ""}<span class="at">best: ${esc(best.retailer)} · ${best.format}${best.inStock ? "" : " · out of stock"}${best.ref ? " · regular price" : ""}</span></div>
+      ${nR > 1 ? `<div class="cmpnote">${offs.length} offers${worst - best.price >= 0.01 ? ` · save <b>${usd(worst - best.price)}</b> vs priciest` : offs.some(o => !o.inStock) ? " · cheaper deal is out of stock" : " · same price everywhere"}</div>` : `<div class="cmpnote">${offs.length > 1 ? offs.length + " editions" : "&nbsp;"}</div>`}
+      <div class="cfoot">
+        <button class="btn sm wide" data-act="open" data-id="${esc(g.id)}">Details<span>${nR > 1 ? " & compare" : ""}</span></button>
+        ${best.inStock ? (inCart(best.id) ? `<button class="btn sm good" data-act="uncart" data-id="${esc(best.id)}" title="In cart: click to remove">✓</button>` : `<button class="btn sm primary" data-act="cart" data-id="${esc(best.id)}" title="Add best offer (${esc(best.retailer)} ${usd(best.price)}) to cart">＋ Cart</button>`) : ""}
+      </div>
+    </div>
+  </article>`;
+}
+
+function viewDetail(id){
+  const g = BYID[id];
+  if (!g) return `<div class="wrap detail"><a class="crumb" href="#/">← Back to deals</a><div class="empty">That product isn’t in the current deals.</div></div>`;
+  const offs = g.offers;
+  const inst = offs.filter(o => o.inStock);
+  const best = (inst.length ? inst : offs)[0];
+  const bestOf = f => { const p = offs.filter(o => o.format === f && o.inStock); return p[0] || offs.filter(o => o.format === f)[0]; };
+  const bd = bestOf("digital"), bp = bestOf("physical");
+  const maxP = Math.max(...offs.map(o => o.regPrice || o.price));
+  const where = f => [...new Set(offs.filter(o => o.format === f).map(o => o.retailer))].join(", ");
+  const fmtExplain = g.fmt === "both"
+    ? `Available <b>digitally</b> (${esc(where("digital"))}) <b>and physically</b> (${esc(where("physical"))}).`
+    : g.fmt === "digital" ? `Only available as a <b>digital download</b> in these deals (${esc(where("digital"))}).`
+    : `Only available as a <b>physical copy</b> in these deals (${esc(where("physical"))}).`;
+  const related = GAMES.filter(x => x.id !== g.id && x.kind === "game" && x.genres.some(y => g.genres.includes(y) && y !== "Other"))
+    .map(x => ({g:x, offs:x.offers, pool:x.offers, best:(x.offers.filter(o=>o.inStock)[0] || x.offers[0]), maxDisc:Math.max(...x.offers.map(o=>o.disc))}))
+    .sort((a,b) => b.maxDisc - a.maxDisc).slice(0, 6);
+  const row = o => {
+    const isBest = o.id === best.id;
+    const dl = daysLeft(o.saleEnds);
+    return {isBest, dl};
+  };
+  return `<div class="wrap detail">
+    <button class="crumb" data-act="back">← Back to deals</button>
+    <div class="hero">
+      <div class="thumb" style="${thumbBg(g.img)}">${img(g.img, g.name)}${best.disc ? `<span class="disc">-${best.disc}%</span>` : ""}</div>
+      <div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">${fmtBadge(g.fmt)}${g.kind!=="game"?`<span class="tag ref">${esc(KIND_LABEL[g.kind])}</span>`:""}${g.genres.map(x => `<span class="tag ref">${esc(x)}</span>`).join("")}</div>
+        <h1>${esc(g.name)}</h1>
+        <div class="desc" style="margin-bottom:6px">${fmtExplain}</div>
+        <div class="meta">
+          ${g.publisher ? `<span>Publisher <b>${esc(g.publisher)}</b></span>` : ""}
+          ${g.release ? `<span>Released <b>${new Date(g.release).toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"})}</b></span>` : ""}
+          ${g.players ? `<span>Players <b>${esc(g.players)}</b></span>` : ""}
+          ${g.rating ? `<span>Rated <b>${esc(g.rating)}</b></span>` : ""}
+          <span>Platform <b>Nintendo Switch 2</b></span>
+        </div>
+        ${g.description ? `<p class="desc">${esc(g.description)}</p>` : ""}
+        <div class="avail">
+          <div class="availbox best"><h5>Best price</h5><div class="big">${usd(best.price)}</div><div class="sub">${esc(best.retailer)} · ${best.format}${best.disc ? ` · ${best.disc}% off` : ""}</div>
+            <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">${cartBtn(best,"sm")}${viewBtn(best,"sm")}</div></div>
+          <div class="availbox ${bd ? "" : "na"}"><h5>☁︎ Best digital</h5><div class="big">${bd ? usd(bd.price) : "Not offered"}</div><div class="sub">${bd ? esc(bd.retailer) + (bd.inStock ? "" : " · out of stock") : "No digital deal found"}</div></div>
+          <div class="availbox ${bp ? "" : "na"}"><h5>▣ Best physical</h5><div class="big">${bp ? usd(bp.price) : "Not offered"}</div><div class="sub">${bp ? esc(bp.retailer) + (bp.inStock ? "" : " · out of stock") : "No physical deal found"}</div></div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="sec">Compare ${offs.length} offer${offs.length>1?"s":""} <span class="legend" style="font-weight:400">cheapest first</span></h2>
+    <div class="tablewrap">
+      <table class="offers">
+        <thead><tr><th>Retailer</th><th>Format</th><th>Listing</th><th>Price</th><th>Regular</th><th>You save</th><th style="text-align:right">Actions</th></tr></thead>
+        <tbody>
+        ${offs.map(o => { const {isBest, dl} = row(o); return `<tr class="${isBest?"bestrow":""}">
+          <td>${retChip(o.retailer)} ${isBest?`<div style="margin-top:6px"><span class="tag best">BEST PRICE</span></div>`:""}</td>
+          <td>${fmtBadge(o.format)}</td>
+          <td class="lst">${esc(o.title)}<div class="note">${esc(o.source)}${o.note ? " · " + esc(o.note) : ""}</div>
+            <div style="margin-top:5px;display:flex;gap:6px;flex-wrap:wrap">${o.inStock?"":`<span class="tag oos">Out of stock</span>`}${o.ref?`<span class="tag ref">Not discounted</span>`:""}${dl!=null&&dl>=0?`<span class="tag ends">Sale ends in ${dl} day${dl===1?"":"s"}</span>`:""}</div></td>
+          <td class="pr">${usd(o.price)}</td>
+          <td>${o.regPrice ? `<s style="color:var(--muted)">${usd(o.regPrice)}</s>` : `<span class="dash">—</span>`}</td>
+          <td>${o.save ? `<span class="save">${usd(o.save)} (${o.disc}%)</span>` : `<span class="dash">—</span>`}</td>
+          <td><div class="acts">${cartBtn(o,"sm")}${viewBtn(o,"sm")}</div></td>
+        </tr>`; }).join("")}
+        </tbody>
+      </table>
+      <div class="offer-cards">
+        ${offs.map(o => { const {isBest, dl} = row(o); return `<div class="oc ${isBest?"bestrow":""}">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${retChip(o.retailer)}${fmtBadge(o.format)}${isBest?`<span class="tag best">BEST PRICE</span>`:""}${o.inStock?"":`<span class="tag oos">Out of stock</span>`}${o.ref?`<span class="tag ref">Not discounted</span>`:""}</div>
+          <div class="lst" style="font-size:13px;color:var(--muted)">${esc(o.title)}</div>
+          <div class="price"><b>${usd(o.price)}</b>${o.regPrice?`<s>${usd(o.regPrice)}</s> <span class="save">save ${usd(o.save)}</span>`:""}</div>
+          ${dl!=null&&dl>=0?`<div><span class="tag ends">Sale ends in ${dl} day${dl===1?"":"s"}</span></div>`:""}
+          <div class="note">${esc(o.source)}${o.note ? " · " + esc(o.note) : ""}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">${cartBtn(o,"sm")}${viewBtn(o,"sm")}</div>
+        </div>`; }).join("")}
+      </div>
+    </div>
+    ${offs.length > 1 ? `<div class="bars">${offs.map(o => `<div class="bar"><span class="lbl">${esc(RET[o.retailer].short)} · ${o.format}</span><div class="track"><div class="fill" style="width:${Math.max(4, o.price / maxP * 100)}%;background:${o.id===best.id?"var(--good)":RET[o.retailer].color}"></div></div><span class="v">${usd(o.price)}</span></div>`).join("")}</div>` : ""}
+    ${related.length ? `<h2 class="sec">More ${esc(g.genres.filter(x=>x!=="Other")[0] || "")} deals</h2><div class="grid">${related.map(cardHTML).join("")}</div>` : ""}
+  </div>`;
+}
+
+function viewCompare(){
+  const rows = GAMES.filter(g => g.retailers.size > 1)
+    .map(g => { const inst = g.offers.filter(o => o.inStock); const best = (inst.length ? inst : g.offers)[0]; const worst = Math.max(...g.offers.map(o => o.price)); return {g, best, spread: worst - best.price}; })
+    .sort((a,b) => b.spread - a.spread);
+  const q = F.q.trim().toLowerCase();
+  const list = q ? rows.filter(r => r.g.search.includes(q)) : rows;
+  return `<div class="wrap detail">
+    <div class="toolbar"><h1>Compare retailers</h1><span class="count">${list.length} games sold by 2+ retailers · biggest price gap first</span></div>
+    <div class="banner" style="display:block">Green = cheapest in-stock offer. Prices marked <span class="tag ref">regular</span> aren’t discounted at that store right now; they’re shown so you can see what a deal is actually worth. Hover a price to see the exact listing (editions can differ).</div>
+    <div class="tablewrap" style="overflow:visible">
+      <table class="cmp">
+        <thead><tr><th>Game</th>${RET_ORDER.map(r => `<th>${retChip(r)}</th>`).join("")}<th>Best deal</th></tr></thead>
+        <tbody>
+        ${list.map(({g, best, spread}) => `<tr data-act="open" data-id="${esc(g.id)}">
+          <td><div class="gname">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : ""}<div>${esc(g.name)}<div style="margin-top:4px">${fmtBadge(g.fmt)}</div></div></div></td>
+          ${RET_ORDER.map(r => { const os = g.offers.filter(o => o.retailer === r); return `<td data-label="${esc(r)}" class="${os.length ? "" : "nod"}">${os.length ? `<div class="cell">${os.map(o => `<div class="po ${o.id===best.id?"best":""}" title="${esc(o.title)}"><b>${usd(o.price)}</b>${fmtBadge(o.format)}${o.ref?`<span class="tag ref">regular</span>`:""}${o.inStock?"":`<span class="tag oos">OOS</span>`}</div>`).join("")}</div>` : `<span class="dash">not in deals</span>`}</td>`; }).join("")}
+          <td data-label="Best deal"><div class="save">${usd(best.price)} at ${esc(RET[best.retailer].short)}</div><div class="note">${spread ? `${usd(spread)} less than the priciest` : "same price"}</div></td>
+        </tr>`).join("")}
+        </tbody>
+      </table>
+    </div>
+  </div>`;
+}
+
+function viewCart(){
+  const t = cartTotals();
+  if (!cart.length) return `<div class="wrap detail"><div class="toolbar"><h1>Your cart</h1></div><div class="empty">Your cart is empty.<br><br><a class="btn primary" href="#/">Browse deals</a></div></div>`;
+  const byRet = {};
+  for (const id of cart){ const o = OFFER[id]; (byRet[o.retailer] ||= []).push(o); }
+  const gidCount = {}; cart.forEach(id => { const g = OFFER[id].gid; gidCount[g] = (gidCount[g] || 0) + 1; });
+  const item = o => {
+    const g = BYID[o.gid];
+    const cheaper = g.offers.filter(x => x.inStock && x.price < o.price - 0.005 && x.id !== o.id && !inCart(x.id))[0];
+    return `<div class="citem">
+      <img src="${esc(g.img || o.img || "")}" alt="" data-act="open" data-id="${esc(g.id)}">
+      <div>
+        <div class="nm" data-act="open" data-id="${esc(g.id)}">${esc(g.name)}</div>
+        <div style="display:flex;gap:6px;margin:5px 0;flex-wrap:wrap">${fmtBadge(o.format)}${o.ref?`<span class="tag ref">Not discounted</span>`:""}</div>
+        <div class="lst">${esc(o.title)}</div>
+        ${cheaper ? `<div class="hint cheaper">💡 Cheaper: ${esc(cheaper.retailer)} ${cheaper.format} at ${usd(cheaper.price)} (save ${usd(o.price - cheaper.price)}) <button class="btn sm good" data-act="swap" data-id="${esc(o.id)}" data-to="${esc(cheaper.id)}">Swap</button></div>` : ""}
+        ${gidCount[o.gid] > 1 ? `<div class="hint dupe">⚠︎ This game is in your cart ${gidCount[o.gid]} times (different retailers/formats)</div>` : ""}
+      </div>
+      <div class="right">
+        <div><b>${usd(o.price)}</b>${o.regPrice ? ` <s style="color:var(--muted);font-size:13px">${usd(o.regPrice)}</s>` : ""}</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end">${viewBtn(o,"sm")}<button class="btn sm ghost" data-act="uncart" data-id="${esc(o.id)}">Remove</button></div>
+      </div>
+    </div>`;
+  };
+  return `<div class="cartpage wrap">
+    <section>
+      <div class="toolbar"><h1>Your cart</h1><span class="count">${cart.length} item${cart.length>1?"s":""} from ${Object.keys(byRet).length} retailer${Object.keys(byRet).length>1?"s":""}</span><span class="sp"></span><a class="btn" href="#/">← Keep browsing</a></div>
+      ${RET_ORDER.filter(r => byRet[r]).map(r => { const os = byRet[r]; const s = os.reduce((a,o) => a + o.price, 0); return `<div class="rgroup"><header>${retChip(r)}<span style="color:var(--muted);font-size:13px">${os.length} item${os.length>1?"s":""} · check out separately on ${esc(r)}</span><span class="sub">${usd(s)}</span></header>${os.map(item).join("")}</div>`; }).join("")}
+    </section>
+    <aside class="summary">
+      <h3>Summary</h3>
+      <div class="srow"><span>Regular price</span><b>${usd(t.reg)}</b></div>
+      <div class="srow savings"><span>Deal savings</span><b>−${usd(t.save)}</b></div>
+      ${RET_ORDER.filter(r => byRet[r]).map(r => `<div class="srow"><span>${esc(r)}</span><span>${usd(byRet[r].reduce((a,o)=>a+o.price,0))}</span></div>`).join("")}
+      <div class="srow total"><span>Subtotal</span><span>${usd(t.sub)}</span></div>
+      <a class="btn primary" href="#/">Continue browsing</a>
+      <button class="btn ghost" data-act="clearCart">Clear cart</button>
+      <div class="fine">Before tax and shipping. This cart is a planning list saved in this browser; buy each item on the retailer’s site with its “View on …” button. Prices were captured ${esc(new Date(DATA.generated).toLocaleString())} and can change.</div>
+    </aside>
+  </div>`;
+}
+
+function footer(){
+  return `<b>Sources</b> (only Nintendo Switch 2 products are included)
+  <ul>${DATA.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a> · checked ${esc(s.checked)} · ${esc(s.how)}</li>`).join("")}</ul>
+  <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">Data built ${esc(new Date(DATA.generated).toLocaleString())}. <button class="btn sm" data-act="refresh">↻ Refresh Nintendo eShop prices</button><span id="refreshMsg"></span></div>`;
+}
+
+/* ---------- router ---------- */
+function route(){
+  const h = location.hash.replace(/^#/, "") || "/";
+  if (h.startsWith("/game/")) return {name:"detail", id:decodeURIComponent(h.slice(6))};
+  if (h.startsWith("/compare")) return {name:"compare"};
+  if (h.startsWith("/cart")) return {name:"cart"};
+  return {name:"browse"};
+}
+let curRoute = null;
+function render(keepScroll){
+  if (!DATA) return;
+  const r = route();
+  const changed = !curRoute || curRoute.name !== r.name || curRoute.id !== r.id;
+  if (changed && curRoute && curRoute.name === "browse") lastBrowseScroll = scrollY;
+  const y = scrollY;
+  $("#app").innerHTML = r.name === "detail" ? viewDetail(r.id) : r.name === "compare" ? viewCompare() : r.name === "cart" ? viewCart() : viewBrowse();
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.route === (r.name === "detail" ? "browse" : r.name)));
+  document.title = r.name === "detail" && BYID[r.id] ? BYID[r.id].name + " · Switch 2 Deal Finder" : "Switch 2 Deal Finder";
+  if (changed){ scrollTo(0, r.name === "browse" ? lastBrowseScroll : 0); }
+  else if (keepScroll !== false) scrollTo(0, y);
+  curRoute = r;
+  updateCartPill();
+  $("#foot").innerHTML = footer();
+}
+function rerender(){ render(true); }
+function setF(patch){ Object.assign(F, patch); saveFilters(); if (route().name !== "browse") location.hash = "#/"; else rerender(); }
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-act]"); if (!el) return;
+  const a = el.dataset.act, v = el.dataset.v;
+  if (el.tagName === "INPUT" || el.tagName === "SELECT") return;
+  switch (a){
+    case "open": if (e.target.closest("a,button") && e.target.closest("a,button") !== el) return; location.hash = "#/game/" + encodeURIComponent(el.dataset.id); break;
+    case "cart": e.stopPropagation(); addToCart(el.dataset.id); break;
+    case "uncart": e.stopPropagation(); removeFromCart(el.dataset.id); break;
+    case "swap": swapInCart(el.dataset.id, el.dataset.to); break;
+    case "back": if (sessionStorage.getItem("s2nav")) history.back(); else location.hash = "#/"; break;
+    case "format": setF({format:v}); break;
+    case "genre": setF({genres: F.genres.includes(v) ? F.genres.filter(x => x !== v) : [...F.genres, v]}); break;
+    case "minDisc": setF({minDisc:+v}); break;
+    case "reset": F = {...DEFAULT_FILTERS}; saveFilters(); $("#q").value = ""; rerender(); break;
+    case "clearChip": {
+      if (v === "q"){ $("#q").value = ""; setF({q:""}); }
+      else if (v.startsWith("genre:")) setF({genres: F.genres.filter(x => x !== v.slice(6))});
+      else if (v.startsWith("ret:")) setF({retailers: F.retailers.filter(x => x !== v.slice(4))});
+      else if (v === "format") setF({format:"any"});
+      else if (v === "maxPrice") setF({maxPrice:null});
+      else if (v === "minDisc") setF({minDisc:0});
+      else setF({[v]:false});
+      break; }
+    case "openFilters": $("#filters").classList.add("open"); showBackdrop(); break;
+    case "closeFilters": closeFilters(); break;
+    case "clearCart": if (confirm("Remove all " + cart.length + " items from your cart?")){ const old = cart.slice(); cart = []; saveCart(); rerender(); toast("Cart cleared", "Undo", () => { cart = old; saveCart(); rerender(); }); } break;
+    case "refresh": refreshData(el); break;
+  }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter" && e.target.matches(".card")) location.hash = "#/game/" + encodeURIComponent(e.target.dataset.id);
+  if (e.key === "Escape") closeFilters();
+  if (e.key === "/" && !e.target.matches("input,select,textarea")){ e.preventDefault(); $("#q").focus(); }
+});
+document.addEventListener("change", e => {
+  const el = e.target, a = el.dataset.act, v = el.dataset.v;
+  if (a === "ret") setF({retailers: el.checked ? [...F.retailers, v] : F.retailers.filter(x => x !== v)});
+  else if (a === "kind") setF({kinds: el.checked ? [...F.kinds, v] : F.kinds.filter(x => x !== v)});
+  else if (a === "toggle") setF({[v]: el.checked});
+  else if (a === "sort") setF({sort: el.value});
+  else if (a === "maxPrice"){ const n = +el.value; setF({maxPrice: n >= +el.dataset.max ? null : n}); }
+});
+document.addEventListener("input", e => {
+  const el = e.target;
+  if (el.dataset.act === "maxPrice"){ const n = +el.value; $("#maxPriceLbl").textContent = n >= +el.dataset.max ? "Any" : usd(n); }
+  if (el.id === "q" || el.id === "q2"){
+    clearTimeout(window._qt); const val = el.value;
+    window._qt = setTimeout(() => {
+      const other = el.id === "q" ? $("#q2") : $("#q"); if (other) other.value = val;
+      F.q = val; saveFilters();
+      const r = route().name;
+      if (r === "compare") rerender();
+      else if (r !== "browse") location.hash = "#/";
+      else { rerender(); const again = document.getElementById(el.id); if (again && document.activeElement !== again){ again.focus(); again.setSelectionRange(val.length, val.length); } }
+    }, 180);
+  }
+});
+function showBackdrop(){ const b = document.createElement("div"); b.className = "backdrop"; b.id = "bd"; b.onclick = closeFilters; document.body.appendChild(b); }
+function closeFilters(){ const f = $("#filters"); if (f) f.classList.remove("open"); const b = $("#bd"); if (b) b.remove(); }
+window.addEventListener("hashchange", () => { sessionStorage.setItem("s2nav", "1"); closeFilters(); render(); });
+window.addEventListener("storage", e => { if (e.key === "s2cart"){ cart = loadCart().filter(id => OFFER[id]); rerender(); } });
+$("#themeBtn").onclick = () => { const t = document.documentElement.dataset.theme === "light" ? "dark" : "light"; document.documentElement.dataset.theme = t; localStorage.setItem("s2theme", t); };
+document.documentElement.dataset.theme = localStorage.getItem("s2theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+
+async function refreshData(btn){
+  btn.disabled = true; const m = $("#refreshMsg"); m.textContent = "Refreshing…";
+  try {
+    const r = await fetch("/api/refresh", {method:"POST"}); const j = await r.json();
+    if (!j.ok) throw new Error(j.output || "failed");
+    await load(); $("#refreshMsg").textContent = "Updated: " + (j.output.trim().split("\n").pop() || "");
+  } catch (err){ ($("#refreshMsg") || m).textContent = "Refresh failed (is the local server running?)"; btn.disabled = false; }
+}
+async function load(){
+  const r = await fetch("data.json", {cache:"no-store"});
+  prep(await r.json());
+  $("#q").value = F.q;
+  render();
+}
+load().catch(err => { $("#app").innerHTML = `<div class="wrap detail"><div class="empty">Couldn’t load data.json: ${esc(err.message)}</div></div>`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# switch2deals — start/stop/open a local stdlib-Python web tool.
+#   switch2deals            start (if needed) and open in the browser
+#   switch2deals stop | restart | status | logs | url
+# Copy next to app.py, rename, then: ln -sf "$PWD/switch2deals" ~/.local/bin/switch2deals
+set -uo pipefail   # NOT -e: an empty `lsof` result would abort the script silently
+
+APP="${APP:-app.py}"
+DIR="$(cd "$(dirname "$(readlink "${BASH_SOURCE[0]}" || echo "${BASH_SOURCE[0]}")")" && pwd)"
+[ -f "$DIR/$APP" ] || DIR="$HOME/switch2-deals"
+
+# macOS /usr/bin/python3 is 3.9; pick the first interpreter >= 3.10.
+pick_python() {
+  for p in "${TOOL_PYTHON:-}" /opt/homebrew/bin/python3 "$HOME/.local/bin/python3.11" /usr/local/bin/python3 python3; do
+    [ -n "$p" ] && command -v "$p" >/dev/null 2>&1 || continue
+    "$p" -c 'import sys; sys.exit(0 if sys.version_info >= (3,10) else 1)' 2>/dev/null && { echo "$p"; return; }
+  done
+  echo "python3"
+}
+PY="$(pick_python)"
+PORT="${TOOL_PORT:-$("$PY" -c 'import json,sys; print(json.load(open(sys.argv[1])).get("port",4343))' "$DIR/config.json" 2>/dev/null || echo 4343)}"
+URL="http://127.0.0.1:$PORT"
+PIDFILE="$DIR/.pid"
+LOG="$DIR/server.log"
+
+running() { [ -f "$PIDFILE" ] && kill -0 "$(cat "$PIDFILE")" 2>/dev/null; }
+healthy() { curl -fsS --max-time 1 "$URL/api/health" >/dev/null 2>&1; }
+# Homebrew's python3 stub re-execs, so $! may be a parent pid; the port listener is the truth.
+listener_pid() { lsof -tiTCP:"$PORT" -sTCP:LISTEN 2>/dev/null | head -1 || true; }
+lan_urls() { for ip in $(ifconfig 2>/dev/null | awk '/inet / && $2 != "127.0.0.1" {print $2}'); do echo "http://$ip:$PORT"; done; }
+
+start() {
+  if healthy; then echo "already up at $URL"; return; fi
+  stop_quiet
+  : > "$LOG"
+  (cd "$DIR" && nohup "$PY" "$APP" >>"$LOG" 2>&1 & echo $! > "$PIDFILE")
+  for _ in $(seq 1 40); do if healthy; then break; fi; sleep 0.25; done
+  if healthy; then echo "up at $URL (pid $(listener_pid), log: $LOG)"; else echo "failed to start; see $LOG"; tail -20 "$LOG"; exit 1; fi
+}
+stop_quiet() {
+  local lp; lp="$(listener_pid)"
+  if [ -n "$lp" ]; then kill "$lp" 2>/dev/null || true; fi
+  if running; then kill "$(cat "$PIDFILE")" 2>/dev/null || true; fi
+  for _ in $(seq 1 30); do if [ -z "$(listener_pid)" ]; then break; fi; sleep 0.1; done
+  lp="$(listener_pid)"
+  if [ -n "$lp" ]; then kill -9 "$lp" 2>/dev/null || true; fi
+  rm -f "$PIDFILE"
+}
+stop() { if [ -n "$(listener_pid)" ] || running; then stop_quiet; echo "stopped"; else rm -f "$PIDFILE"; echo "not running"; fi; }
+open_browser() { if command -v open >/dev/null; then (open "$URL" >/dev/null 2>&1 &); else echo "open $URL"; fi; }
+
+case "${1:-}" in
+  stop) stop ;;
+  restart) stop; start; open_browser ;;
+  status) if healthy; then echo "up at $URL (pid $(listener_pid))"; else echo "down"; fi ;;
+  logs) tail -n 50 -f "$LOG" ;;
+  url) echo "$URL"; lan_urls ;;
+  ""|start|open) start; open_browser ;;
+  *) echo "usage: switch2deals [start|stop|restart|status|logs|url]"; exit 2 ;;
+esac
