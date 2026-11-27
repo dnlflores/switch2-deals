@@ -14,6 +14,7 @@ Run:  python3 build_data.py   (rewrites data.json; the site picks it up on reloa
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -47,7 +48,9 @@ def algolia(params: dict) -> dict:
 # ---------------------------------------------------------------- normalising
 EDITION_RE = re.compile(
     r"\b(super\s+)?(digital\s+)?(deluxe|ultimate|premium|standard|day\s*1|launch|feral|pawsome|ninja|"
-    r"immortal|explorer|headliners|years\s*1-2\s*fighters)\s+edition\b", re.I)
+    r"immortal|explorer|headliners|years\s*1-2\s*fighters|tarnished|gold|steelbook|cozy|holiday\s+play|"
+    r"signature)\s+edition\b", re.I)
+UPGRADE_RE = re.compile(r"\bupgrade\s*(pack|pass)?\b", re.I)
 
 
 def norm_key(title: str) -> str:
@@ -56,23 +59,28 @@ def norm_key(title: str) -> str:
     t = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", t)            # [Digital Code], (Digital), (PS5)
     t = t.split("|")[0]                                     # "It Takes Two | Nintendo Switch 2 |Cartridge"
     t = re.sub(r"nintendo switch\s*2\s*edition(\s*upgrade\s*(pack|pass))?", " ", t)
-    t = re.sub(r"for nintendo switch\s*2.*$", " ", t)
+    t = re.sub(r"for (nintendo )?switch\s*2.*$", " ", t)
     t = re.sub(r"nintendo switch\s*2", " ", t)
     t = re.sub(r"\bnintendo switch\b", " ", t)
     t = EDITION_RE.sub(" ", t)
     t = re.sub(r"\bea sports\b", " ", t)
     t = re.sub(r"\bu\.?s\.? version\b", " ", t)
+    t = re.sub(r"['’]", "", t)                              # director's / director’s / directors
     t = re.sub(r"[^a-z0-9]+", " ", t)
-    return re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"\s+", " ", t).strip()
+    return ALIASES.get(t, t)
+
+
+ALIASES = {"nick toons the dice of destiny": "nicktoons the dice of destiny"}
 
 
 def clean_title(title: str) -> str:
     """Display name for a game group."""
-    t = re.sub(r"\s*\[[^\]]*\]|\s*\((Digital|PS5)\)", "", title)
+    t = re.sub(r"\s*\[[^\]]*\]|\s*\((Digital|PS5|Target Exclusive)\)", "", title)
     t = t.split("|")[0]
     t = re.sub(r"\s*[-–—]\s*Nintendo Switch™?\s*2(\s*Edition)?\s*$", "", t)
     t = re.sub(r"\s*[-–—]?\s*Nintendo Switch™?\s*2\s*Edition", "", t)
-    t = re.sub(r"\s+for Nintendo Switch™?\s*2", "", t)
+    t = re.sub(r"\s+for (Nintendo )?Switch™?\s*2", "", t)
     t = re.sub(r"\s*[-–—]\s*(Standard|Deluxe|Day 1) Edition\s*$", "", t)
     t = re.sub(r"[™®]", "", t)
     return re.sub(r"\s+", " ", t).strip(" -–")
@@ -151,6 +159,92 @@ def walmart_offers() -> list[dict]:
     return out
 
 
+# ---- Target: live from target.com's own product API (public key used by target.com); snapshot fallback
+TARGET_KEY = "9f36aeafbe60771e321a7cc95a78140772ab3e96"
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/140.0.0.0 Safari/537.36")
+
+
+def target_fetch() -> list[dict]:
+    prods, off = [], 0
+    while True:
+        q = {"count": 24, "default_purchasability_filter": "true", "include_sponsored": "false",
+             "keyword": "nintendo switch 2 games", "offset": off, "page": "/s/nintendo switch 2 games",
+             "platform": "desktop", "pricing_store_id": "2845", "store_ids": "2845", "zip": "21224",
+             "visitor_id": "01A21E06C9A30200B972CC6FB3AA67D7", "key": TARGET_KEY, "channel": "WEB",
+             "faceted_value": "4bmrplnph40"}  # Compatibility: Nintendo Switch 2
+        req = urllib.request.Request(
+            "https://redsky.target.com/redsky_aggregations/v1/web/plp_search_v2?" + urllib.parse.urlencode(q),
+            headers={"User-Agent": UA, "Origin": "https://www.target.com", "Referer": "https://www.target.com/"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)["data"]["search"]
+        prods += d["products"]
+        off += 24
+        if off >= d["search_response"]["metadata"]["total_results"] or not d["products"]:
+            break
+    slim = []
+    for p in prods:
+        it = p["item"]
+        if it.get("product_classification", {}).get("item_type", {}).get("name") != "Video Games":
+            continue
+        fmt = next((re.sub(r"<[^>]+>", "", b).split(":", 1)[1].strip() for b in
+                    it["product_description"].get("bullet_descriptions") or [] if b.startswith("<B>Format:")), None)
+        slim.append({"tcin": p["tcin"], "title": html.unescape(it["product_description"]["title"]),
+                     "url": it["enrichment"]["buy_url"], "img": it["enrichment"]["image_info"]["primary_image"]["url"],
+                     "format": fmt, "price": p.get("price") or {}})
+    return slim
+
+
+def target_offers() -> tuple[list[dict], list[dict], str]:
+    """(on-sale offers, regular-price offers for comparison, 'live'|'snapshot')."""
+    try:
+        items, how = target_fetch(), "live"
+        (RAW / "target.json").write_text(json.dumps(items, indent=1, ensure_ascii=False))
+    except Exception as e:  # blocked or down: keep the last good snapshot
+        print(f"target live fetch failed ({e}); using raw/target.json", file=sys.stderr)
+        items, how = json.loads((RAW / "target.json").read_text()), "snapshot"
+    sale, ref, seen = [], [], set()
+    for it in items:
+        pr, title = it["price"], it["title"]
+        if it["tcin"] in seen or "switch 2" not in title.lower() or pr.get("current_retail") is None:
+            continue
+        seen.add(it["tcin"])
+        on_sale = pr.get("formatted_current_price_type") == "sale" and pr.get("reg_retail", 0) > pr["current_retail"]
+        fmt = (it.get("format") or "").lower()
+        o = {"retailer": "Target", "format": "digital" if fmt == "digital" else "physical", "title": title,
+             "price": pr["current_retail"], "regPrice": pr.get("reg_retail") if on_sale else None,
+             "url": it["url"], "img": it["img"] + "?wid=500&hei=500&qlt=80&fmt=webp", "inStock": True,
+             "source": "Target deals" if on_sale else "Target (regular price, not on sale)",
+             "note": ("Download code in box" if "code" in fmt else None) if on_sale else
+                     "Not on sale at Target right now, shown for comparison",
+             "id": f"tgt-{it['tcin']}", "kind": "upgrade" if UPGRADE_RE.search(title) else "game"}
+        (sale if on_sale else ref).append(o)
+    return sale, ref, how
+
+
+# ---- Best Buy: browser snapshot (Best Buy blocks non-browser clients)
+def bestbuy_offers() -> list[dict]:
+    d = json.loads((RAW / "bestbuy.json").read_text())
+    out = []
+    for sku, pr in d["prices"].items():
+        n = d["names"].get(sku)
+        if not n or pr.get("skuType") == "marketplace" or pr.get("currentPrice") is None:
+            continue  # third-party marketplace sellers are skipped
+        title = n["skushortlabel"]
+        digital = "[digital]" in title.lower() or pr.get("skuType") == "game"
+        reg = pr.get("regularPrice")
+        out.append({
+            "retailer": "Best Buy", "format": "digital" if digital else "physical", "title": title,
+            "price": pr["currentPrice"], "regPrice": reg if reg and reg > pr["currentPrice"] else None,
+            "url": "https://www.bestbuy.com" + n["pdpUrl"],
+            "img": f"https://pisces.bbystatic.com/image2/{n['imageUrl']};maxHeight=500;maxWidth=500;format=webp",
+            "inStock": pr.get("dotComDisplayStatus", "active") == "active",
+            "source": "Best Buy deals", "note": "Download code in box" if "code in box" in title.lower() else None,
+            "id": f"bby-{sku}", "kind": "upgrade" if UPGRADE_RE.search(title) else "game",
+        })
+    return out
+
+
 def nintendo_hit_to_offer(h: dict, on_sale: bool) -> dict:
     p = h["price"]
     end = (h.get("eshopDetails") or {}).get("discountPriceEnd")
@@ -218,6 +312,9 @@ GENRE_OVERRIDES = {
     "ninja baseball league man bases loaded": ["Action", "Sports"],
     "tales of arise beyond the dawn": ["Action", "Role playing"],
     "toy story retro roundup toy story 3 complete edition double pack": ["Action", "Adventure"],
+    "call of duty modern warfare 4": ["Action", "Shooting"],
+    "fortnite darkfire ice bundle": ["Action", "Shooting"],
+    "just dance decades of hits limited edition": ["Music", "Party"],
 }
 
 # ---------------------------------------------------------------- assemble
@@ -225,27 +322,38 @@ def main() -> int:
     offers = amazon_offers() + walmart_offers()
     for o in offers:
         o["kind"] = "game"
+    tgt_sale, tgt_ref, tgt_how = target_offers()
+    bby = bestbuy_offers()
     nin = nintendo_deals()
-    offers += nin
-    print(f"amazon+walmart: {len(offers) - len(nin)}  nintendo deals: {len(nin)}")
+    offers += tgt_sale + bby + nin
+    print(f"amazon+walmart: {len(offers) - len(nin) - len(tgt_sale) - len(bby)}  target: {len(tgt_sale)} on sale "
+          f"({tgt_how})  best buy: {len(bby)}  nintendo deals: {len(nin)}")
 
     groups: dict[str, dict] = {}
 
     def gkey(o):
+        if o["kind"] == "upgrade":
+            return "upgrade::" + norm_key(UPGRADE_RE.sub(" ", o["title"]))
         k = norm_key(o["title"])
-        return k if o["kind"] == "game" else f"{o['kind']}::{k}::{o['id']}" if o["kind"] == "dlc" else f"upgrade::{k}"
+        return k if o["kind"] == "game" else f"{o['kind']}::{k}::{o['id']}"
 
     for o in offers:
         k = gkey(o)
         g = groups.setdefault(k, {"key": k, "kind": o["kind"], "offers": []})
         g["offers"].append(o)
 
-    # eShop reference price for games that only Amazon/Walmart have on sale
+    # Target regular prices only for games already on sale somewhere else (comparison, not a deal)
+    for o in tgt_ref:
+        g = groups.get(gkey(o))
+        if g and not any(x["retailer"] == "Target" for x in g["offers"]):
+            g["offers"].append(o)
+
+    # eShop reference price for games that only other retailers have on sale
     for k, g in groups.items():
         if g["kind"] != "game" or any(o["retailer"] == "Nintendo eShop" for o in g["offers"]):
             continue
         h = nintendo_lookup(g["offers"][0]["title"])
-        if h:
+        if h and h["price"].get("finalPrice") is not None:
             g["offers"].append(nintendo_hit_to_offer(h, bool(h["price"].get("discounted"))))
 
     out = []
@@ -269,9 +377,12 @@ def main() -> int:
             if not genres:
                 h = genre_lookup(k.split("::", 1)[1])
                 genres = (h or {}).get("gameGenreLabels") or []
-        # display name: prefer shortest non-bundle title
-        name_src = sorted(offs, key=lambda o: (o["retailer"] != "Nintendo eShop", len(o["title"])))[0]["title"]
-        name = clean_title(name_src) if g["kind"] == "game" else name_src.replace("™", "").replace("®", "")
+        # display name: games use the shortest cleaned title (the plain edition); upgrades keep Nintendo's name
+        if g["kind"] == "game":
+            name = sorted((clean_title(o["title"]) for o in offs), key=lambda t: (len(t), t.isupper()))[0]
+        else:
+            name_src = sorted(offs, key=lambda o: (o["retailer"] != "Nintendo eShop", len(o["title"])))[0]["title"]
+            name = name_src.replace("™", "").replace("®", "")
         img = next((o["img"] for o in offs if o["retailer"] == "Nintendo eShop" and o.get("img")), None) \
             or next((o["img"] for o in offs if o.get("img")), None)
         out.append({
@@ -295,6 +406,11 @@ def main() -> int:
              "checked": "2026-11-27", "how": "scraped in a browser"},
             {"name": "IGN: Walmart $30 Switch 2 deals", "url": "https://www.ign.com/articles/walmart-drops-a-whole-bunch-ps5-and-switch-2-games-to-just-30-for-a-limited-time-black-friday-2026",
              "checked": "2026-11-23 (article date)", "how": "Walmart blocked live checks; prices are IGN's"},
+            {"name": "Target: Switch 2 games on sale", "url": "https://www.target.com/s?searchTerm=nintendo+switch+2+games",
+             "checked": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if tgt_how == "live" else "last good snapshot",
+             "how": "live from target.com's product API" if tgt_how == "live" else "target.com unreachable at build time; snapshot"},
+            {"name": "Best Buy: Switch 2 games on sale", "url": "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&qp=currentoffers_facet%3DCurrent+Deals%7EOn+Sale%5Eplatformcompatibilitymv_facet%3DCompatible+Platform%7ENintendo+Switch+2&st=nintendo+switch+2+games",
+             "checked": "2026-11-27", "how": "scraped in a browser (Best Buy blocks automated refreshes); marketplace sellers skipped"},
             {"name": "Nintendo eShop sales & deals", "url": "https://www.nintendo.com/us/store/sales-and-deals/",
              "checked": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "how": "live from nintendo.com search index"},
         ],

@@ -10,7 +10,7 @@
   --accent:#e60012; --accent2:#ff3b47; --good:#22c55e; --good-bg:rgba(34,197,94,.12); --warn:#f59e0b;
   --digital:#3b82f6; --digital-bg:rgba(59,130,246,.15); --physical:#f59e0b; --physical-bg:rgba(245,158,11,.15);
   --both:#a855f7; --both-bg:rgba(168,85,247,.16); --shadow:0 8px 30px rgba(0,0,0,.35); --img:#f4f5f7;
-  --amazon:#ff9900; --walmart:#0071dc; --nintendo:#e60012;
+  --amazon:#ff9900; --walmart:#0071dc; --nintendo:#e60012; --target:#ff5c8a; --bestbuy:#ffe000;
 }
 [data-theme=light]{
   --bg:#f4f5f8; --panel:#ffffff; --card:#ffffff; --card2:#f1f3f7; --border:#e1e4ea; --text:#141821; --muted:#5d6678;
@@ -155,7 +155,9 @@ table.cmp{width:100%;border-collapse:collapse}
 .cmp .gname{display:flex;gap:12px;align-items:center;font-weight:700;min-width:220px}
 .cmp .gname img{width:48px;height:48px;object-fit:contain;background:var(--img);border-radius:8px;flex:none}
 .cell{display:flex;flex-direction:column;gap:5px}
-.po{display:flex;align-items:center;gap:7px;white-space:nowrap;padding:3px 6px;border-radius:8px}
+.po{display:flex;align-items:center;gap:6px;flex-wrap:wrap;white-space:nowrap;padding:3px 6px;border-radius:8px}
+.cmp th,.cmp td{padding-left:10px;padding-right:10px}
+.cmp .gname{min-width:180px}
 .po b{font-size:15px}
 .po.best{background:var(--good-bg);outline:1px solid color-mix(in srgb,var(--good) 45%,transparent)}
 .po.best b{color:var(--good)}
@@ -244,7 +246,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
 <body>
 <header>
   <div class="wrap hbar">
-    <a class="logo" href="#/"><span class="mark">S2</span><span>Switch 2 Deal Finder<small>Black Friday 2026 · Amazon · Walmart · Nintendo eShop</small></span></a>
+    <a class="logo" href="#/"><span class="mark">S2</span><span>Switch 2 Deal Finder<small>Black Friday 2026 · Amazon · Walmart · Target · Best Buy · Nintendo eShop</small></span></a>
     <div class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search Switch 2 deals…" autocomplete="off"></div>
     <nav class="tabs">
       <a class="tab" data-route="browse" href="#/"><span>🎮</span><span class="lbl">Browse</span></a>
@@ -263,9 +265,11 @@ footer ul{margin:6px 0 0;padding-left:18px}
 const RET = {
   "Amazon": {color:"var(--amazon)", short:"Amazon"},
   "Walmart": {color:"var(--walmart)", short:"Walmart"},
+  "Target": {color:"var(--target)", short:"Target"},
+  "Best Buy": {color:"var(--bestbuy)", short:"Best Buy"},
   "Nintendo eShop": {color:"var(--nintendo)", short:"eShop"},
 };
-const RET_ORDER = ["Amazon","Walmart","Nintendo eShop"];
+const RET_ORDER = ["Amazon","Walmart","Target","Best Buy","Nintendo eShop"];
 const IS_LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
 const KIND_LABEL = {game:"Games & bundles", upgrade:"Switch 2 upgrade packs", dlc:"DLC & add-ons"};
 const DEFAULT_FILTERS = {q:"", genres:[], retailers:[], format:"any", kinds:["game","upgrade"], maxPrice:null, minDisc:0, saleOnly:false, inStock:false, multi:false, sort:"disc"};
@@ -284,10 +288,11 @@ function loadFilters(){ try { return {...DEFAULT_FILTERS, ...JSON.parse(sessionS
 function saveFilters(){ sessionStorage.setItem("s2f", JSON.stringify(F)); }
 function loadCart(){ try { return JSON.parse(localStorage.getItem("s2cart") || "[]"); } catch { return []; } }
 function saveCart(){ localStorage.setItem("s2cart", JSON.stringify(cart)); updateCartPill(); }
-function fmtBadge(kind){
+function fmtBadge(kind, compact){
   const ic = {digital:"☁︎", physical:"▣", both:"☁︎+▣"}[kind];
   const tx = {digital:"Digital", physical:"Physical", both:"Digital + Physical"}[kind];
-  return `<span class="fmt ${kind}" title="${tx}">${ic} ${tx}</span>`;
+  const short = {digital:"Dig", physical:"Phys", both:"Both"}[kind];
+  return `<span class="fmt ${kind}" title="${tx}">${ic} ${compact ? short : tx}</span>`;
 }
 function fmtOf(formats){ return formats.has("digital") && formats.has("physical") ? "both" : formats.has("physical") ? "physical" : "digital"; }
 function retChip(r){ return `<span class="ret"><i style="background:${RET[r].color}"></i>${esc(RET[r].short)}</span>`; }
@@ -586,7 +591,7 @@ function viewCompare(){
         <tbody>
         ${list.map(({g, best, spread}) => `<tr data-act="open" data-id="${esc(g.id)}">
           <td><div class="gname">${g.img ? `<img loading="lazy" src="${esc(g.img)}" alt="">` : ""}<div>${esc(g.name)}<div style="margin-top:4px">${fmtBadge(g.fmt)}</div></div></div></td>
-          ${RET_ORDER.map(r => { const os = g.offers.filter(o => o.retailer === r); return `<td data-label="${esc(r)}" class="${os.length ? "" : "nod"}">${os.length ? `<div class="cell">${os.map(o => `<div class="po ${o.id===best.id?"best":""}" title="${esc(o.title)}"><b>${usd(o.price)}</b>${fmtBadge(o.format)}${o.ref?`<span class="tag ref">regular</span>`:""}${o.inStock?"":`<span class="tag oos">OOS</span>`}</div>`).join("")}</div>` : `<span class="dash">not in deals</span>`}</td>`; }).join("")}
+          ${RET_ORDER.map(r => { const os = g.offers.filter(o => o.retailer === r); return `<td data-label="${esc(r)}" class="${os.length ? "" : "nod"}">${os.length ? `<div class="cell">${os.map(o => `<div class="po ${o.id===best.id?"best":""}" title="${esc(o.title)}"><b>${usd(o.price)}</b>${fmtBadge(o.format, true)}${o.ref?`<span class="tag ref">regular</span>`:""}${o.inStock?"":`<span class="tag oos">OOS</span>`}</div>`).join("")}</div>` : `<span class="dash">not in deals</span>`}</td>`; }).join("")}
           <td data-label="Best deal"><div class="save">${usd(best.price)} at ${esc(RET[best.retailer].short)}</div><div class="note">${spread ? `${usd(spread)} less than the priciest` : "same price"}</div></td>
         </tr>`).join("")}
         </tbody>
@@ -640,7 +645,7 @@ function viewCart(){
 function footer(){
   return `<b>Sources</b> (only Nintendo Switch 2 products are included)
   <ul>${DATA.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a> · checked ${esc(s.checked)} · ${esc(s.how)}</li>`).join("")}</ul>
-  <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">Data built ${esc(new Date(DATA.generated).toLocaleString())}.${IS_LOCAL ? ` <button class="btn sm" data-act="refresh">↻ Refresh Nintendo eShop prices</button><span id="refreshMsg"></span>` : " Nintendo eShop prices update automatically once a day."}</div>`;
+  <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">Data built ${esc(new Date(DATA.generated).toLocaleString())}.${IS_LOCAL ? ` <button class="btn sm" data-act="refresh">↻ Refresh Nintendo + Target prices</button><span id="refreshMsg"></span>` : " Nintendo eShop and Target prices update automatically once a day."}</div>`;
 }
 
 /* ---------- router ---------- */

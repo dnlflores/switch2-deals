@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T17:14:11+00:00",
+ "generated": "2026-11-27T17:38:30+00:00",
  "sources": [
   {
    "name": "Amazon store page (Switch 2 items)",
@@ -20,9 +20,21 @@
    "how": "Walmart blocked live checks; prices are IGN's"
   },
   {
+   "name": "Target: Switch 2 games on sale",
+   "url": "https://www.target.com/s?searchTerm=nintendo+switch+2+games",
+   "checked": "2026-11-27 17:38 UTC",
+   "how": "live from target.com's product API"
+  },
+  {
+   "name": "Best Buy: Switch 2 games on sale",
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&qp=currentoffers_facet%3DCurrent+Deals%7EOn+Sale%5Eplatformcompatibilitymv_facet%3DCompatible+Platform%7ENintendo+Switch+2&st=nintendo+switch+2+games",
+   "checked": "2026-11-27",
+   "how": "scraped in a browser (Best Buy blocks automated refreshes); marketplace sellers skipped"
+  },
+  {
    "name": "Nintendo eShop sales & deals",
    "url": "https://www.nintendo.com/us/store/sales-and-deals/",
-   "checked": "2026-11-27 17:14 UTC",
+   "checked": "2026-11-27 17:38 UTC",
    "how": "live from nintendo.com search index"
   }
  ],
@@ -185,7 +197,7 @@
    ]
   },
   {
-   "id": "assassin-s-creed-shadows",
+   "id": "assassins-creed-shadows",
    "name": "Assassin's Creed Shadows",
    "kind": "game",
    "genres": [
@@ -530,8 +542,8 @@
    ]
   },
   {
-   "id": "bluey-s-happy-snaps",
-   "name": "Bluey's Happy Snaps: Deluxe Edition",
+   "id": "blueys-happy-snaps",
+   "name": "Bluey's Happy Snaps",
    "kind": "game",
    "genres": [
     "Action",
@@ -544,6 +556,34 @@
    "players": "2+",
    "rating": "Everyone",
    "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "BLUEY'S HAPPY SNAPS - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/nintendo-bluey-39-s-happy-snaps-switch-2/-/A-1010809630",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b1b6716c-e673-4cb2-99a5-bd43a3baecdd?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1010809630",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Bluey's Happy Snaps - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/blueys-happy-snaps-nintendo-switch-2/JXWPJ44GJ8",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/47172f3c-67b3-40ae-9db3-b0b35a8b0ffb.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6675495",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -562,8 +602,39 @@
    ]
   },
   {
-   "id": "bluey-s-quest-for-the-gold-pen",
-   "name": "Bluey's Quest For The Gold Pen",
+   "id": "blueys-happy-snaps-activity-book-edition",
+   "name": "BLUEY'S HAPPY SNAPS: ACTIVITY BOOK EDITION",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://target.scene7.com/is/image/Target/GUEST_09e93cd3-0c51-411e-b944-371d1b25da12?wid=500&hei=500&qlt=80&fmt=webp",
+   "description": null,
+   "publisher": "Gameloft",
+   "release": "2026-10-15T00:00:00.000Z",
+   "players": "2+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "BLUEY'S HAPPY SNAPS: ACTIVITY BOOK EDITION (Target Exclusive) - Nintendo Switch 2 (Target Exclusive)",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/bluey-39-s-happy-snaps-activity-book-edition-nintendo-switch-2/-/A-1011689708",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_09e93cd3-0c51-411e-b944-371d1b25da12?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011689708",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "blueys-quest-for-the-gold-pen",
+   "name": "Bluey's Quest for The Gold Pen",
    "kind": "game",
    "genres": [
     "Action",
@@ -588,6 +659,34 @@
      "source": "Amazon store page",
      "note": "Amazon Black Friday Deal",
      "id": "amz-B0FX5ZWTF1",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Bluey's Quest for The Gold Pen - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 36.99,
+     "url": "https://www.target.com/p/bluey-39-s-quest-for-the-gold-pen-nintendo-switch-2/-/A-95046794",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c574cfa9-9f21-4b83-af5d-231c8bfe56e4?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95046794",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Bluey's Quest for The Gold Pen - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/blueys-quest-for-the-gold-pen-nintendo-switch-2/J3R8FX5JLY",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/713c6368-132c-469a-899e-4fd9db477775.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6650614",
      "kind": "game"
     },
     {
@@ -667,6 +766,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Bubsy 4D: Pawsome Edition - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/bubsy-4d-pawsome-edition-nintendo-switch-2/-/A-95234403",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b0cd94ad-6eff-47b9-b9fb-2afea23d3346?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95234403",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Bubsy 4D - Pawsome Edition - Nintendo Switch 2",
+     "price": 41.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/bubsy-4d-pawsome-edition-nintendo-switch-2/J3GWGV53GH",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/ae0e0cbd-29e9-4e31-93f5-7c6531f57df2.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6670178",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Bubsy 4D",
@@ -679,6 +806,80 @@
      "note": "Not on sale at Nintendo right now, shown for comparison",
      "saleEnds": null,
      "id": "nin-70010000105506",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "call-of-duty-modern-warfare-4",
+   "name": "Call of Duty: Modern Warfare 4",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70070000038823/2b5183a5101958c52dbfc62bb165ca2d4c6d794518c2868aa515e50658880478",
+   "description": null,
+   "publisher": "Activision",
+   "release": "2026-10-30T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Call of Duty: Modern Warfare 4 Standard Edition - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/call-of-duty-modern-warfare-4-standard-edition-nintendo-switch-2/JJGXP36GW5",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/92c91454-db05-4522-938a-1b838fba501e.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6690529",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Call of Duty: Modern Warfare 4 Standard Edition - Nintendo Switch 2 [Digital]",
+     "price": 59.49,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/call-of-duty-modern-warfare-4-standard-edition-nintendo-switch-2-digital/JCQ6H4G75J",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/05b8fdfd-952b-4dd6-9e1e-3d68e4957eb9.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6690680",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Call of Duty: Modern Warfare 4: Standard Edition - Nintendo Switch 2 (Digital)",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/call-of-duty-modern-warfare-4-standard-edition-nintendo-switch-2-digital/-/A-1012737517",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_a7a4299b-2591-4680-b455-278adcdeb265?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012737517",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Call of Duty®: Modern Warfare® 4 - Standard Edition",
+     "price": 59.49,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70070000038823/2b5183a5101958c52dbfc62bb165ca2d4c6d794518c2868aa515e50658880478",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70070000038823",
      "kind": "game"
     }
    ]
@@ -715,7 +916,7 @@
    ]
   },
   {
-   "id": "dlc-claws-of-awaji-assassin-s-creed-shadows-nin-70050000070375",
+   "id": "dlc-claws-of-awaji-assassins-creed-shadows-nin-70050000070375",
    "name": "Claws of Awaji - Assassin's Creed Shadows",
    "kind": "dlc",
    "genres": [
@@ -840,6 +1041,53 @@
    ]
   },
   {
+   "id": "cronos-the-new-dawn",
+   "name": "Cronos: The New Dawn",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7268cfbd1d244f89a589fd4cea4801f1_1024",
+   "description": null,
+   "publisher": "Bloober Team",
+   "release": "2025-09-05T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Cronos: The New Dawn - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/cronos-the-new-dawn-nintendo-switch-2/J3GWP6KL45",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0d94b124-f14b-4874-9742-771d16d4e104.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6643236",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Cronos: The New Dawn",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/cronos-the-new-dawn-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7268cfbd1d244f89a589fd4cea4801f1_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000100072",
+     "kind": "game"
+    }
+   ]
+  },
+  {
    "id": "daemon-x-machina-titanic-scion",
    "name": "Daemon X Machina: Titanic Scion",
    "kind": "game",
@@ -897,6 +1145,20 @@
      "note": null,
      "saleEnds": "2026-12-01T07:59:59Z",
      "id": "nin-70070000028273",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Daemon X Machina: Titanic Scion - Nintendo Switch 2",
+     "price": 36.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/daemon-x-machina-titanic-scion-nintendo-switch-2/-/A-94711031",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_0984cdb3-996d-4abc-ad8d-7182d19acfb1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-94711031",
      "kind": "game"
     }
    ]
@@ -996,7 +1258,7 @@
   },
   {
    "id": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2",
-   "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 Ultimate Edition",
+   "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles 2",
    "kind": "game",
    "genres": [
     "Action",
@@ -1023,6 +1285,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000040305",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles 2 - Nintendo Switch 2 Edition",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition/-/A-1014516338",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_4e7d66a4-8974-4b0c-a04c-3c02cf0c5ce3?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1014516338",
      "kind": "game"
     }
    ]
@@ -1124,8 +1400,54 @@
    ]
   },
   {
+   "id": "diablo-iv-age-of-hatred-collection",
+   "name": "Diablo IV: Age of Hatred Collection",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104364/4c544799018dc8769991610ef5cdce81e7052f318ec6ccd7871dbc52b61d8552",
+   "description": null,
+   "publisher": "Blizzard Entertainment",
+   "release": "2026-09-15T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Diablo IV: Age of Hatred Collection [Code in Box] - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/diablo-iv-age-of-hatred-collection-code-in-box-nintendo-switch-2/JJGXP36JZS",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/09be3858-9f65-4487-85d9-05223ffdbfa6.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": "Download code in box",
+     "id": "bby-6687751",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Diablo® IV: Age of Hatred Collection",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/diablo-iv-age-of-hatred-collection-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104364/4c544799018dc8769991610ef5cdce81e7052f318ec6ccd7871dbc52b61d8552",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000104364",
+     "kind": "game"
+    }
+   ]
+  },
+  {
    "id": "digimon-story-time-stranger",
-   "name": "Digimon Story Time Stranger Deluxe Edition",
+   "name": "Digimon Story: Time Stranger",
    "kind": "game",
    "genres": [
     "Role playing"
@@ -1150,6 +1472,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000033404",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Digimon Story: Time Stranger - Nintendo Switch 2",
+     "price": 58.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/digimon-story-time-stranger-nintendo-switch-2/-/A-1009713742",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b2cfcad2-f067-405e-a46b-bd7813589e77?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1009713742",
      "kind": "game"
     }
    ]
@@ -1202,6 +1538,20 @@
    "rating": "Everyone",
    "offers": [
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Disney Dreamlight Valley Cozy Edition - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/disney-dreamlight-valley-cozy-edition-nintendo-switch-2/J3GWGV5G7H",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f3ffa56c-aa6f-4749-81c9-5adc89d1f3d9.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6693201",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Disney Dreamlight Valley - Nintendo Switch™ 2 Edition",
@@ -1214,6 +1564,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000122446",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Disney Dreamlight Valley Cozy Edition Nintendo Switch 2 Edition",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/disney-dreamlight-valley-cozy-edition-nintendo-switch-2-edition/-/A-1014049407",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9e8cf4e1-9664-424e-beb5-f920700dab9d?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1014049407",
      "kind": "game"
     }
    ]
@@ -1248,6 +1612,62 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Donkey Kong Bananza - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/donkey-kong-bananza-nintendo-switch-2/-/A-94694203",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_41f584e1-7fd4-4662-b468-81591de2d057?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94694203",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Donkey Kong Bananza - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/donkey-kong-bananza-nintendo-switch-2-digital/-/A-94727461",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_5aadfc71-71af-4463-9ce8-6de5587e6695?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94727461",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Donkey Kong Bananza - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/donkey-kong-bananza-nintendo-switch-2/J7GSL5JFFJ",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/97dcf94b-b0b9-485c-8fb4-da66f835aab7.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6414108",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Donkey Kong Bananza - Nintendo Switch 2 [Digital]",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/donkey-kong-bananza-nintendo-switch-2-digital/JCQ6HKW574",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d2f8f0a8-9aad-4c1c-86f9-f4750d017726.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6631064",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Donkey Kong™ Bananza",
@@ -1266,7 +1686,7 @@
   },
   {
    "id": "dragon-ball-sparking-zero",
-   "name": "DRAGON BALL: Sparking! ZERO Deluxe Edition",
+   "name": "Dragon Ball Sparking Zero",
    "kind": "game",
    "genres": [
     "Fighting"
@@ -1278,6 +1698,20 @@
    "players": "4+",
    "rating": "Teen",
    "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Dragon Ball Sparking Zero - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/dragon-ball-sparking-zero-nintendo-switch-2/JXWPJ44897",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4c865e57-6e21-4ca3-bb13-327fdbad5bb9.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6642759",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -1291,6 +1725,197 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000029713",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Dragon Ball: Sparking! Zero - Nintendo Switch 2",
+     "price": 37.49,
+     "regPrice": null,
+     "url": "https://www.target.com/p/dragon-ball-sparking-zero-nintendo-switch-2/-/A-94907156",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_41534cd5-3181-4629-82ef-6600854e8d25?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-94907156",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "dragon-quest-i-ii-hd-2d-remake",
+   "name": "DRAGON QUEST I & II HD-2D Remake",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e68efbc6e8d40d68d926c0f4d40caa7_1024",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2025-10-30T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "DRAGON QUEST I & II HD-2D Remake - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/dragon-quest-i-38-ii-hd-2d-remake-nintendo-switch-2/-/A-94781027",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c684b083-b63f-4a22-983e-a00614fe70b3?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94781027",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "DRAGON QUEST I & II HD-2D Remake - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2/JXL9RG8PXH",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/03586827-b945-44f4-b7a6-cf03077cc1ca.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6634889",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "DRAGON QUEST I & II HD-2D Remake",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/dragon-quest-i-and-ii-hd-2d-remake-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e68efbc6e8d40d68d926c0f4d40caa7_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000100027",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "dragon-quest-vii-reimagined",
+   "name": "DRAGON QUEST VII Reimagined",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0a96263fa56749fabfbe5509144cbabc_1024",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-02-05T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "DRAGON QUEST VII Reimagined - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 44.99,
+     "url": "https://www.target.com/p/dragon-quest-vii-reimagined-nintendo-switch-2/-/A-94986909",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_8d4a2da2-cce5-4cd6-8256-9ce385befb66?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94986909",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "DRAGON QUEST VII Reimagined - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/dragon-quest-vii-reimagined-nintendo-switch-2/JXL9RG8PP6",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7751ddbb-de62-40ff-97f6-14077a01d5cf.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6646333",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "DRAGON QUEST VII Reimagined",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/dragon-quest-vii-reimagined-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0a96263fa56749fabfbe5509144cbabc_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000098990",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition",
+   "name": "DRAGON QUEST XI S: Echoes of an Elusive Age Definitive Edition",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097770/2f38431f900de078c4e5057f8ed8604ca63ae15ff64f509c3619d355368712c0",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-09-24T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2/-/A-1011839195",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_575b6303-4451-498d-ae60-60c9a380cd8a?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011839195",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "DRAGON QUEST XI S: Echoes of an Elusive Age Definitive Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2/JXL9RG8P6Z",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0ba7aafb-f463-4d87-bb69-e6ade276011e.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6680668",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097770/2f38431f900de078c4e5057f8ed8604ca63ae15ff64f509c3619d355368712c0",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000097770",
      "kind": "game"
     }
    ]
@@ -1342,6 +1967,34 @@
    "rating": "Everyone",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "EA SPORTS FC 27 - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/project-purple-nintendo-switch-2/-/A-1012571546",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_8476f5c9-6c96-48a8-9522-86b534733682?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012571546",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "EA SPORTS FC 27 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/ea-sports-fc-27-nintendo-switch-2/J7CYFSSTP2",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/36830d3e-1ff6-40db-bd78-0f5401b0e370.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6686542",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "EA SPORTS FC™ 27",
@@ -1388,6 +2041,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "EA SPORTS Madden NFL 27 - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 64.99,
+     "url": "https://www.target.com/p/ea-sports-madden-nfl-27-nintendo-switch-2/-/A-1011566877",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_ba6bda9c-3937-4c34-b6f2-318e73365574?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011566877",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "EA SPORTS Madden NFL 27 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/ea-sports-madden-nfl-27-nintendo-switch-2/J7CYF9PJR5",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/065b5d29-3b4d-4edd-b748-aca80025ca46.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6680982",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "EA SPORTS™ Madden NFL 27",
@@ -1431,6 +2112,66 @@
      "note": null,
      "saleEnds": "2026-11-30T07:59:59Z",
      "id": "nin-70010000113743",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "elden-ring",
+   "name": "Elden Ring Tarnished Edition",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097552/f3d61166a53c383afaaf592c364796b7ef842298f0343c1620ecf0905bf337bf",
+   "description": null,
+   "publisher": "Bandai Namco Entertainment",
+   "release": "2026-08-28T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Elden Ring Tarnished Edition - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.target.com/p/elden-ring-tarnished-edition-nintendo-switch-2/-/A-1010995547",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_02201d9f-63fe-4da7-8dda-fea06cc792f6?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1010995547",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Elden Ring Tarnished Edition - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.bestbuy.com/product/elden-ring-tarnished-edition-nintendo-switch-2/JXWPJ4489V",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/275c3f06-fa48-4b8f-8672-1cd605273361.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6676795",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "ELDEN RING Tarnished Edition",
+     "price": 79.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/elden-ring-tarnished-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097552/f3d61166a53c383afaaf592c364796b7ef842298f0343c1620ecf0905bf337bf",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000097552",
      "kind": "game"
     }
    ]
@@ -1493,6 +2234,65 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000102997",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "farming-simulator",
+   "name": "Farming Simulator: Signature Edition",
+   "kind": "game",
+   "genres": [
+    "Simulation"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4c0ecbc9716b435a84b147a9c2ee4f8c_1024",
+   "description": null,
+   "publisher": "GIANTS Software",
+   "release": "2025-12-09T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Farming Simulator: Signature Edition for Switch 2 - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/farming-simulator-signature-edition-for-switch-2-nintendo-switch-2/J39HPTHLZR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/c08fe028-92db-4cfe-b644-429e20ef30df.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6649556",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Farming Simulator: Signature Edition - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/farming-simulator-signature-edition-nintendo-switch-2/-/A-95012855",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_af555159-a954-4d0e-b79a-760ed369aa6d?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95012855",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Farming Simulator: Signature Edition",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/farming-simulator-signature-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4c0ecbc9716b435a84b147a9c2ee4f8c_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000099920",
      "kind": "game"
     }
    ]
@@ -1562,8 +2362,127 @@
    ]
   },
   {
-   "id": "fire-emblem-fortune-s-weave",
-   "name": "Fire Emblem: Fortune’s Weave",
+   "id": "final-fantasy-vii-rebirth",
+   "name": "Final Fantasy VII Rebirth",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bb9a6fc27ef5495092fef99c002472d4_1024",
+   "description": "Continue Cloud’s journey in FINAL FANTASY VII REBIRTH on Nintendo Switch 2. Experience an epic RPG with unforgettable characters and cinematic storytelling.",
+   "publisher": "SQUARE ENIX",
+   "release": "2026-06-03T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "FINAL FANTASY VII REBIRTH (Day One Edition Includes Exclusive Magic: The Gathering—FINAL FANTASY Promo Card) - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/final-fantasy-vii-rebirth-day-one-edition-includes-exclusive-magic-the-gathering-final-fantasy-promo-card-nintendo-switch-2/JXL9RG8PRK",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/600b519f-7e3b-4136-87ec-354cd4979e99.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6671514",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/final-fantasy-vii-rebirth-nintendo-switch-2/-/A-1015450327",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_844c30b6-6449-47e6-9171-1db3440ea2b0?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1015450327",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "FINAL FANTASY VII REBIRTH",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-rebirth-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bb9a6fc27ef5495092fef99c002472d4_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000112477",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii-remake-intergrade",
+   "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/abe6eda314824116b40e91c5ef115ed0_1024",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-01-22T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/final-fantasy-vii-remake-intergrade-nintendo-switch-2/-/A-95004151",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b79a36e9-a8fc-4760-9b42-204c3e9fed7c?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95004151",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/final-fantasy-vii-remake-intergrade-nintendo-switch-2/JXL9RG8PSW",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d6824bbd-6511-4fc6-b3cf-d6220b9aa15f.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6646387",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-remake-intergrade-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/abe6eda314824116b40e91c5ef115ed0_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000101698",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "fire-emblem-fortunes-weave",
+   "name": "Fire Emblem: Fortune's Weave",
    "kind": "game",
    "genres": [
     "Role playing",
@@ -1591,6 +2510,20 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Fire Emblem: Fortune's Weave - Nintendo Switch 2 Edition",
+     "price": 79.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/fire-emblem-fortune-39-s-weave-nintendo-switch-2-edition/-/A-1012015062",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_823a7e56-07bb-41cf-a0d2-b568efc43a44?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012015062",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Fire Emblem™: Fortune’s Weave",
@@ -1603,6 +2536,37 @@
      "note": "Not on sale at Nintendo right now, shown for comparison",
      "saleEnds": null,
      "id": "nin-70010000126929",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "fortnite-darkfire-ice-bundle",
+   "name": "FORTNITE - Darkfire & Ice Bundle",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Shooting"
+   ],
+   "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0e995b72-c36f-425a-8ea9-09748d5198fc.png;maxHeight=500;maxWidth=500;format=webp",
+   "description": null,
+   "publisher": null,
+   "release": null,
+   "players": null,
+   "rating": null,
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "FORTNITE - Darkfire & Ice Bundle - Nintendo Switch 2",
+     "price": 15.99,
+     "regPrice": 19.99,
+     "url": "https://www.bestbuy.com/product/fortnite-darkfire-ice-bundle-nintendo-switch-2/J3GWGV52QG",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0e995b72-c36f-425a-8ea9-09748d5198fc.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6648842",
      "kind": "game"
     }
    ]
@@ -1665,6 +2629,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000098177",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Goodnight Universe - Nintendo Switch 2",
+     "price": 22.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/goodnight-universe-nintendo-switch-2/-/A-95004156",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e5f8f2b4-b924-4e9b-8595-befaf0bf58f7?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95004156",
      "kind": "game"
     }
    ]
@@ -2108,8 +3086,221 @@
    ]
   },
   {
+   "id": "hello-kitty-island-adventure-friendship-bundle",
+   "name": "Hello Kitty Island Adventure: Friendship Bundle",
+   "kind": "game",
+   "genres": [
+    "Adventure",
+    "Simulation"
+   ],
+   "img": "https://target.scene7.com/is/image/Target/GUEST_813c4345-3fdf-48ab-8577-f80a1b470ec7?wid=500&hei=500&qlt=80&fmt=webp",
+   "description": null,
+   "publisher": "Sunblink",
+   "release": "2025-01-30T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Hello Kitty Island Adventure : Friendship Bundle - Nintendo Switch 2 Edition",
+     "price": 49.99,
+     "regPrice": 59.99,
+     "url": "https://www.target.com/p/hello-kitty-island-adventure-friendship-bundle-nintendo-switch-2-edition/-/A-1012856125",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_813c4345-3fdf-48ab-8577-f80a1b470ec7?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012856125",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Hello Kitty Island Adventure: Friendship Bundle - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/hello-kitty-island-adventure-friendship-bundle-nintendo-switch-2/J3GWGV58QZ",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/711f8a73-a5aa-4cb2-bc60-c135be10e70a.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6687871",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "hello-kitty-party-land",
+   "name": "Hello Kitty Party Land",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Party",
+    "Tabletop"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118151/9586dc80a23d5d9c295c0a235c1e6e3563ad09c8990a4ce5aac37e57ff184e10",
+   "description": null,
+   "publisher": "Bandai Namco Entertainment",
+   "release": "2026-10-29T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Hello Kitty Party Land Day 1 Edition - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/hello-kitty-party-land-day-1-edition-nintendo-switch-2/-/A-1012019664",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_ca8b948f-da05-40b8-9d01-1f995d8140cf?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012019664",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Hello Kitty Party Land Day 1 Edition: Premium Edition - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/hello-kitty-party-land-day-1-edition-premium-edition-nintendo-switch-2/-/A-1012019659",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_89d9aeef-a022-42da-9190-d61021d5a153?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012019659",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Hello Kitty Party Land Day 1 Edition - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/hello-kitty-party-land-day-1-edition-nintendo-switch-2/JXWPJ44GYR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/56a38208-e43c-420b-a072-235a881913b6.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6683556",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Hello Kitty Party Land",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/hello-kitty-party-land-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118151/9586dc80a23d5d9c295c0a235c1e6e3563ad09c8990a4ce5aac37e57ff184e10",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000118151",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "high-on-life-2",
+   "name": "High on Life 2",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/399fa3e84edd4809bdf04d2434eec0f7_1024",
+   "description": null,
+   "publisher": "Squanch Games",
+   "release": "2026-07-01T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "High on Life 2 for Nintendo Switch 2 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/high-on-life-2-for-nintendo-switch-2-nintendo-switch-2/J3K48LK9P2",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7e97727f-2943-446d-b42e-209e6229ccaf.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6668884",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "High On Life 2",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/high-on-life-2-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/399fa3e84edd4809bdf04d2434eec0f7_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000103446",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "hitman-world-of-assassination",
+   "name": "HITMAN World of Assassination - Signature Edition",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5ae5594ed5b546bca46d7bf0602650b1_1024",
+   "description": null,
+   "publisher": "IO Interactive",
+   "release": "2025-06-05T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "HITMAN World of Assassination - Signature Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/hitman-world-of-assassination-signature-edition-nintendo-switch-2/J3K48LKGL2",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/a0b32e2b-025f-44c7-89bb-b10d4c604942.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6631401",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "HITMAN World of Assassination - Signature Edition",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/hitman-world-of-assassination-signature-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5ae5594ed5b546bca46d7bf0602650b1_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000095780",
+     "kind": "game"
+    }
+   ]
+  },
+  {
    "id": "hogwarts-legacy",
-   "name": "Hogwarts Legacy: Digital Deluxe Edition",
+   "name": "Hogwarts Legacy",
    "kind": "game",
    "genres": [
     "Action",
@@ -2123,6 +3314,34 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Hogwarts Legacy - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 47.49,
+     "url": "https://www.target.com/p/hogwarts-legacy-nintendo-switch-2/-/A-94739919",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c2b46391-06f5-4b38-abdf-738094137e75?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94739919",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Hogwarts Legacy - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/hogwarts-legacy-nintendo-switch-2/J3KZRPYHGW",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6afd6818-144a-4358-b35e-25fe4f3156e7.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6632481",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Hogwarts Legacy: Digital Deluxe Edition",
@@ -2135,6 +3354,65 @@
      "note": null,
      "saleEnds": "2026-12-01T07:59:59Z",
      "id": "nin-70070000027672",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "hot-wheels-infinite-rush",
+   "name": "Hot Wheels Infinite Rush",
+   "kind": "game",
+   "genres": [
+    "Racing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112369/6ccf31ee1859b39390825b1e880f83a140954769b2ca72876351a75950397cfb",
+   "description": null,
+   "publisher": "Milestone",
+   "release": "2026-09-10T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Hot Wheels Infinite Rush - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 43.99,
+     "url": "https://www.target.com/p/hot-wheels-infinite-rush-nintendo-switch-2/-/A-1011958258",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_869e7312-7a08-480f-be87-94bb026331f1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011958258",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Hot Wheels Infinite Rush - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/hot-wheels-infinite-rush-nintendo-switch-2/J3GWC56X49",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4aa18f8b-33e7-4aea-811d-646011475a16.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6681491",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "HOT WHEELS™ Infinite Rush",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/hot-wheels-infinite-rush-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112369/6ccf31ee1859b39390825b1e880f83a140954769b2ca72876351a75950397cfb",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000112369",
      "kind": "game"
     }
    ]
@@ -2167,6 +3445,20 @@
      "note": null,
      "saleEnds": "2026-12-10T07:59:59Z",
      "id": "nin-70010000113087",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "inKONBINI: One Store. Many Stories - Premium Edition - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/nintendo-inkonbini-one-store-many-stories-premium-edition-switch-2/-/A-1010491880",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_baff5f84-802f-449f-a264-d778fd9d95ac?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1010491880",
      "kind": "game"
     }
    ]
@@ -2201,6 +3493,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "It Takes Two - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/it-takes-two-nintendo-switch-2/-/A-1013006764",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_0c1f43e7-a2f8-466f-b1c4-4668ec7cbed1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1013006764",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "It Takes Two - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/it-takes-two-nintendo-switch-2/J7CYFSST8W",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f1941970-a6f0-4add-8a7d-4b96664496fa.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6691899",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "It Takes Two",
@@ -2213,6 +3533,97 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000121106",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "just-dance-decades-of-hits-limited-edition",
+   "name": "Just Dance: Decades of Hits Limited Edition",
+   "kind": "game",
+   "genres": [
+    "Music",
+    "Party"
+   ],
+   "img": "https://target.scene7.com/is/image/Target/GUEST_a78bc6fc-7fd9-402d-b521-bdfe5e570e15?wid=500&hei=500&qlt=80&fmt=webp",
+   "description": null,
+   "publisher": null,
+   "release": null,
+   "players": null,
+   "rating": null,
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Just Dance: Decades of Hits Limited Edition (Target Exclusive) - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/just-dance-decades-of-hits-limited-edition-target-exclusive-nintendo-switch-2/-/A-1013149499",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_a78bc6fc-7fd9-402d-b521-bdfe5e570e15?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1013149499",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-collection",
+   "name": "KINGDOM HEARTS Collection",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70070000036603/c2d3ec51b82dccb275e9031c449e7fc1819fd380769159ace26e02431169b689",
+   "description": "Experience the full KINGDOM HEARTS saga on Nintendo Switch 2. Includes HD 1.5+2.5 ReMIX, 2.8 Final Chapter Prologue, and KINGDOM HEARTS III + Re Mind.",
+   "publisher": "SQUARE ENIX",
+   "release": "2026-10-08T00:00:00.000Z",
+   "players": null,
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 74.99,
+     "url": "https://www.bestbuy.com/product/kingdom-hearts-collection-i-iii-nintendo-switch-2/JXL9RG8PKF",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/21a7e560-3947-4812-95e3-511c5168eccd.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6681813",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Kingdom Hearts Collection (I-III) - Nintendo Switch 2 (Digital)",
+     "price": 74.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/kingdom-hearts-collection-i-iii-nintendo-switch-2-digital/-/A-1014287235",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_2adafbfa-d78a-49c7-be2a-0d736b3effc3?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1014287235",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "KINGDOM HEARTS Collection [I～III]",
+     "price": 74.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/kingdom-hearts-collection-i-iii-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70070000036603/c2d3ec51b82dccb275e9031c449e7fc1819fd380769159ace26e02431169b689",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70070000036603",
      "kind": "game"
     }
    ]
@@ -2294,6 +3705,62 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Kirby Air Riders - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 59.99,
+     "url": "https://www.target.com/p/kirby-air-riders-nintendo-switch-2/-/A-94926871",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_8daacc63-1905-4dec-9812-f0bd8eb96ac1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94926871",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Kirby Air Riders (Digital) - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/kirby-air-riders-digital-nintendo-switch-2/-/A-94934094",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e47ea86f-da22-47e8-8f4d-68425e1d1e67?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94934094",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Kirby Air Riders - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/kirby-air-riders-nintendo-switch-2/J7GSL5JVCV",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/fc15c572-ed55-478f-9c87-4eb8881d8f4b.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6643959",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Kirby Air Riders - Nintendo Switch 2 [Digital]",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/kirby-air-riders-nintendo-switch-2-digital/JCQ6HZCPR3",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/282f8c59-10e9-4ee5-b6e4-44ad39545239.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6644410",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Kirby™ Air Riders",
@@ -2326,6 +3793,34 @@
    "rating": "Everyone 10+",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Kirby and the Forgotten Land + Star-Crossed World - Nintendo Switch 2 (Digital)",
+     "price": 55.99,
+     "regPrice": 79.99,
+     "url": "https://www.target.com/p/kirby-and-the-forgotten-land-star-crossed-world-nintendo-switch-2-digital/-/A-94863257",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e7f88750-6397-49d9-bbbb-7b6ed5c3d5d7?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94863257",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World - Nintendo Switch 2 [Digital]",
+     "price": 55.99,
+     "regPrice": 79.99,
+     "url": "https://www.bestbuy.com/product/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-nintendo-switch-2-digital/JCQ6HK5R97",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/fdb6ffff-264a-4a55-8208-17ddbedae9e2.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6636842",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Kirby™ and the Forgotten Land – Nintendo Switch™ 2 Edition + Star-Crossed World",
@@ -2343,11 +3838,12 @@
    ]
   },
   {
-   "id": "upgrade-kirby-and-the-forgotten-land-star-crossed-world-upgrade-pack",
+   "id": "upgrade-kirby-and-the-forgotten-land-star-crossed-world",
    "name": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World Upgrade Pack",
    "kind": "upgrade",
    "genres": [
-    "Other"
+    "Action",
+    "Adventure"
    ],
    "img": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70050000056893/22d7ab5ddcaa1a9e76f66aa649c723604ff913487a7f1dd542d91ae82301187a",
    "description": null,
@@ -2356,6 +3852,34 @@
    "players": null,
    "rating": "Everyone 10+",
    "offers": [
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Kirby and the Forgotten Land + Star-Crossed World Upgrade Pack - Nintendo Switch 2 (Digital)",
+     "price": 13.99,
+     "regPrice": 19.99,
+     "url": "https://www.target.com/p/kirby-and-the-forgotten-land-star-crossed-world-upgrade-pack-nintendo-switch-2-digital/-/A-94727478",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_ad8111dd-4067-4bc9-8eeb-b99c4235f13a?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94727478",
+     "kind": "upgrade"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World Upgrade Pack - Nintendo Switch 2 [Digital]",
+     "price": 13.99,
+     "regPrice": 19.99,
+     "url": "https://www.bestbuy.com/product/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-upgrade-pack-nintendo-switch-2-digital/JCQ6HKWH72",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/622bed83-83f0-4e50-adf4-ea6a27217827.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6630687",
+     "kind": "upgrade"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -2407,7 +3931,7 @@
   },
   {
    "id": "lego-batman-legacy-of-the-dark-knight",
-   "name": "LEGO Batman: Legacy of the Dark Knight Deluxe Edition",
+   "name": "LEGO Batman: Legacy of the Dark Knight",
    "kind": "game",
    "genres": [
     "Action",
@@ -2420,6 +3944,20 @@
    "players": "2+",
    "rating": "Everyone 10+",
    "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "LEGO Batman: Legacy of the Dark Knight Standard Edition - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/lego-batman-legacy-of-the-dark-knight-standard-edition-nintendo-switch-2/J3KZRPYVTQ",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4ff36a14-ae06-4245-8a76-f4774c96f612.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6667514",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -2434,12 +3972,116 @@
      "saleEnds": "2026-12-01T07:59:59Z",
      "id": "nin-70070000036661",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "LEGO Batman: Legacy of the Dark Knight - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/lego-batman-legacy-of-the-dark-knight-nintendo-switch-2/-/A-95128913",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9c2b7d24-b3bb-4a58-9fa3-704cbf1e97fd?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95128913",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "lego-harry-potter-collection",
+   "name": "LEGO Harry Potter Collection",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106142/764ef4670e685227d2fc98f94dcba45dfb2c8e2c97c00ae5cf750df0775a399e",
+   "description": null,
+   "publisher": "WB Games",
+   "release": "2026-10-16T00:00:00.000Z",
+   "players": "2+",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "LEGO Harry Potter Collection - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/lego-harry-potter-collection-nintendo-switch-2/-/A-1013040982",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_0b8eeac9-5f5e-4ca8-a8a5-1f2f16b803ec?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1013040982",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Lego Harry Potter Collection for Nintendo Switch 2 - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/lego-harry-potter-collection-for-nintendo-switch-2-nintendo-switch-2/J3KZRPPGXG",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/a1df6df2-816a-4c01-835a-835afedfee08.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6690918",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "LEGO® Harry Potter™ Collection",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/lego-harry-potter-collection-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106142/764ef4670e685227d2fc98f94dcba45dfb2c8e2c97c00ae5cf750df0775a399e",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000106142",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "lets-sing-2027-2-mic-bundle",
+   "name": "Let's Sing 2027 2 Mic Bundle",
+   "kind": "game",
+   "genres": [
+    "Music"
+   ],
+   "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/04cc8317-a7ac-4b2f-a6b7-df2d04b7be1b.png;maxHeight=500;maxWidth=500;format=webp",
+   "description": null,
+   "publisher": "THQ Nordic",
+   "release": "2026-11-03T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Let's Sing 2027 2 Mic Bundle - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/lets-sing-2027-2-mic-bundle-nintendo-switch-2/J3L7FXTR4F",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/04cc8317-a7ac-4b2f-a6b7-df2d04b7be1b.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6688411",
+     "kind": "game"
     }
    ]
   },
   {
    "id": "little-nightmares-iii",
-   "name": "Little Nightmares III Deluxe Edition",
+   "name": "Little Nightmares III",
    "kind": "game",
    "genres": [
     "Action",
@@ -2452,6 +4094,20 @@
    "players": "Single player",
    "rating": "Teen",
    "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Little Nightmares III - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/little-nightmares-iii-nintendo-switch-2/JXWPJ4489G",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f821b460-6bd2-4870-90bb-083a04a7d637.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6637557",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -2503,7 +4159,7 @@
   },
   {
    "id": "marvel-cosmic-invasion",
-   "name": "MARVEL Cosmic Invasion",
+   "name": "Marvel Cosmic Invasion",
    "kind": "game",
    "genres": [
     "Action"
@@ -2544,6 +4200,48 @@
      "kind": "game"
     },
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Marvel Cosmic Invasion - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/marvel-cosmic-invasion-nintendo-switch-2/J3GWGV5XW2",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/849e4c5f-6c86-4cf5-8f25-d051a0932f65.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6665447",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Marvel Cosmic Invasion Deluxe Edition - Nintendo Switch 2",
+     "price": 54.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/marvel-cosmic-invasion-deluxe-edition-nintendo-switch-2/J3GWGV5XKH",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0493ad40-4418-4a2c-8e56-e51dd3cc36c6.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6665464",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Marvel Cosmic Invasion Deluxe Edition - Nintendo Switch 2",
+     "price": 54.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/marvel-cosmic-invasion-deluxe-edition-nintendo-switch-2/-/A-95077958",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_013ce7fb-5b3e-43bd-b3a9-cd4554430245?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95077958",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "MARVEL Cosmic Invasion",
@@ -2575,6 +4273,20 @@
    "rating": "Teen to Mature",
    "offers": [
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/metal-gear-solid-master-collection-vol-2-nintendo-switch-2/J76T5H3L4S",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/3ef831d5-f7e3-4c19-8b0f-2fe94662273c.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6671909",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
@@ -2587,6 +4299,241 @@
      "note": null,
      "saleEnds": "2026-12-07T07:59:59Z",
      "id": "nin-70070000033532",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2 - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/metal-gear-solid-master-collection-vol-2-nintendo-switch-2-digital/-/A-1013255586",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_6ca190d2-964f-46b4-bad0-aaa21c908fce?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1013255586",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "metaphor-refantazio",
+   "name": "Metaphor: ReFantazio",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105915/0f5874d364377a4acfde5a8ed55cb41d7afaf0956f322470e79dce3d252e6522",
+   "description": null,
+   "publisher": "SEGA",
+   "release": "2026-11-12T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Metaphor: ReFantazio Launch Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/metaphor-refantazio-launch-edition-nintendo-switch-2/JXKWQRV29R",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/24ee8e1a-0a31-4fbb-825e-56000af1c1cc.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6691303",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Metaphor: ReFantazio SteelBook Edition - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/metaphor-refantazio-steelbook-edition-nintendo-switch-2/JXKWQRV294",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/24ee8e1a-0a31-4fbb-825e-56000af1c1cc.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6691304",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Metaphor: ReFantazio - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/metaphor-refantazio-nintendo-switch-2/-/A-1013451337",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_4b7147ac-9819-4d57-91f3-1fb7dd1ae7df?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1013451337",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Metaphor: ReFantazio",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/metaphor-refantazio-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105915/0f5874d364377a4acfde5a8ed55cb41d7afaf0956f322470e79dce3d252e6522",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000105915",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "metroid-prime-4-beyond",
+   "name": "Metroid Prime 4: Beyond",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b5e5024675c044939961f79a4813f752_1024",
+   "description": "Samus Aran returns in Metroid Prime 4: Beyond for Nintendo Switch 2. Explore alien worlds, uncover new powers, and experience a thrilling sci‑fi adventure.",
+   "publisher": "Nintendo",
+   "release": "2025-12-04T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Metroid Prime 4: Beyond - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 50.99,
+     "url": "https://www.target.com/p/metroid-prime-4-beyond-nintendo-switch-2/-/A-94971843",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_edf7d004-7bda-4a8b-89bd-9db91bfed3e5?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94971843",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Metroid Prime 4: Beyond - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/metroid-prime-4-beyond-nintendo-switch-2-digital/-/A-95015392",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c5f2d44a-cf9b-465a-92d9-b31931fb7352?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95015392",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Metroid Prime 4: Beyond - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/metroid-prime-4-beyond-nintendo-switch-2/J7GSL5JFV6",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6da133c9-1e2b-4388-b8a4-2aa62804b383.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6646359",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Metroid Prime 4: Beyond - Nintendo Switch 2 [Digital]",
+     "price": 49.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/metroid-prime-4-beyond-nintendo-switch-2-digital/JCQ6HZ2WLT",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1a825db6-9a86-4b1d-a123-f6efd346749e.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6646459",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Metroid Prime™ 4: Beyond – Nintendo Switch™ 2 Edition",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-nintendo-switch-2-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b5e5024675c044939961f79a4813f752_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000104849",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "monopoly-star-wars-heroes-vs-villains",
+   "name": "Monopoly: Star Wars Heroes vs. Villains",
+   "kind": "game",
+   "genres": [
+    "Tabletop"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5996bcf256064086a037c40d5b00167e_1024",
+   "description": null,
+   "publisher": "Ubisoft",
+   "release": "2026-06-30T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Monopoly: Star Wars Heroes vs. Villains - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/monopoly-star-wars-heroes-vs-villains-nintendo-switch-2/J3ZY37H9T6",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/ec19eaf3-186b-4f30-8602-d1d9f16db309.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6673883",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Monopoly: Star Wars Heroes vs. Villains - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/monopoly-star-wars-heroes-vs-villains-nintendo-switch-2/-/A-95296395",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_3f985d04-ce1b-4099-b756-b53edf28528c?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95296395",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Monopoly: Star Wars™ Heroes vs. Villains",
+     "price": 29.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/monopoly-star-wars-heroes-vs-villains-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5996bcf256064086a037c40d5b00167e_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000107624",
      "kind": "game"
     }
    ]
@@ -2651,12 +4598,26 @@
      "saleEnds": "2026-12-11T07:59:59Z",
      "id": "nin-70010000118041",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Moonlighter 2: The Endless Vault - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/moonlighter-2-the-endless-vault-nintendo-switch-2/-/A-1012971480",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_723d4fd0-8bdb-4561-addc-dbd249564360?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012971480",
+     "kind": "game"
     }
    ]
   },
   {
    "id": "mortal-kombat-legacy-kollection",
-   "name": "Mortal Kombat: Legacy Kollection",
+   "name": "Mortal Kombat Legacy Kollection",
    "kind": "game",
    "genres": [
     "Action",
@@ -2699,6 +4660,20 @@
      "kind": "game"
     },
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Mortal Kombat Legacy Kollection - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/mortal-kombat-legacy-kollection-nintendo-switch-2/J3GWGV533R",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/3237a55c-5676-4f29-966d-85ca84a52b65.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6665378",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Mortal Kombat: Legacy Kollection",
@@ -2717,7 +4692,7 @@
   },
   {
    "id": "mouse-p-i-for-hire",
-   "name": "MOUSE: P.I. For Hire",
+   "name": "Mouse: P.I. For Hire",
    "kind": "game",
    "genres": [
     "Action",
@@ -2745,6 +4720,20 @@
      "kind": "game"
     },
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Mouse: P.I. For Hire - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/mouse-p-i-for-hire-nintendo-switch-2/J3GWGV5XVR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d0fbb4ae-4e98-45b4-ba6a-791219d6b3cf.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6675017",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "MOUSE: P.I. For Hire",
@@ -2762,8 +4751,8 @@
    ]
   },
   {
-   "id": "my-hero-academia-all-s-justice",
-   "name": "MY HERO ACADEMIA: All’s Justice",
+   "id": "my-hero-academia-alls-justice",
+   "name": "My Hero Academia All's Justice",
    "kind": "game",
    "genres": [
     "Action",
@@ -2790,6 +4779,81 @@
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000036920",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "My Hero Academia All's Justice - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/my-hero-academia-all-39-s-justice-nintendo-switch-2/-/A-1012277437",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c1fdc8f3-ad53-4c44-979c-144f5c4cfa5d?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012277437",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "nba-2k27",
+   "name": "NBA 2K27",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Simulation",
+    "Sports"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116953/7e8f05843f86a543d64ff1ea3a5963073e882ec2f988494cbc7fecdd51678b18",
+   "description": null,
+   "publisher": "2K",
+   "release": "2026-09-04T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "NBA 2K27 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/nba-2k27-nintendo-switch-2/JXHY5RH5K9",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/698c24d2-efc5-41c8-b614-c1bd4deb7506.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6687154",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "NBA 2K27 - Nintendo Switch 2",
+     "price": 51.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/mcb-27-nintendo-switch-2/-/A-1012695228",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_2b2447f3-7602-404a-944d-0045e656c39c?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012695228",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "NBA 2K27",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/nba-2k27-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116953/7e8f05843f86a543d64ff1ea3a5963073e882ec2f988494cbc7fecdd51678b18",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000116953",
+     "kind": "game"
     }
    ]
   },
@@ -2808,6 +4872,34 @@
    "players": "4+",
    "rating": "Everyone 10+",
    "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Nick Toons & The Dice of Destiny - Nintendo Switch 2 Edition",
+     "price": 19.99,
+     "regPrice": 24.99,
+     "url": "https://www.target.com/p/nick-toons-38-the-dice-of-destiny-nintendo-switch-2-edition/-/A-95044669",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9257a973-b19f-4847-a939-183271341a86?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95044669",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Nicktoons & The Dice of Destiny - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/nicktoons-the-dice-of-destiny-nintendo-switch-2/J3GW3LGY3W",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d67628bf-ade2-4108-ab7f-8b88027436ff.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6664587",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -2885,6 +4977,20 @@
      "source": "Spawn Wave Amazon list",
      "note": null,
      "id": "amz-B0H4P1YH4P",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Nintendo Switch Sports Resort - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/nintendo-switch-sports-resort-nintendo-switch-2-digital/-/A-1012015084",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e047a7dd-57f5-4b16-8f40-fdf0f91de7d1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012015084",
      "kind": "game"
     },
     {
@@ -3000,6 +5106,155 @@
    ]
   },
   {
+   "id": "octopath-traveler",
+   "name": "Octopath Traveler",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108543/b792a2c9250cc70c335b63491dcad0c50884d282eb1e949e2223ab87c11193fd",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-10-01T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "OCTOPATH TRAVELER - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 59.99,
+     "url": "https://www.target.com/p/octopath-traveler-nintendo-switch-2/-/A-1012616001",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_cc88cc56-9d5d-4cb5-a329-3fdf85140886?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012616001",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "OCTOPATH TRAVELER - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/octopath-traveler-nintendo-switch-2/JXL9RG8PVR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/dadf965d-4378-4a51-8746-a4fe7bb29d7c.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6686305",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Octopath Traveler™ ",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/octopath-traveler-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108543/b792a2c9250cc70c335b63491dcad0c50884d282eb1e949e2223ab87c11193fd",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000108543",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "octopath-traveler-0",
+   "name": "OCTOPATH TRAVELER 0",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/01a3df7d5e4343bfbbce909176599eb3_1024",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2025-12-04T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "OCTOPATH TRAVELER 0 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/octopath-traveler-0-nintendo-switch-2/JXL9RG8PGK",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/ba628d7d-05ff-419e-9400-0417f0f59828.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6642741",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "OCTOPATH TRAVELER 0",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/octopath-traveler-0-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/01a3df7d5e4343bfbbce909176599eb3_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000097827",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "octopath-traveler-ii",
+   "name": "OCTOPATH TRAVELER II",
+   "kind": "game",
+   "genres": [
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108548/d4ee410411bb207f269c574d30997c3bc5998109163ff42d2cf0043caba198cd",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-10-01T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "OCTOPATH TRAVELER II - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/octopath-traveler-ii-nintendo-switch-2/JXL9RG8PV4",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/c472bf76-6676-436f-8f23-35b586088e0b.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6686308",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "OCTOPATH TRAVELER II",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/octopath-traveler-ii-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108548/d4ee410411bb207f269c574d30997c3bc5998109163ff42d2cf0043caba198cd",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000108548",
+     "kind": "game"
+    }
+   ]
+  },
+  {
    "id": "once-upon-a-katamari",
    "name": "Once Upon A KATAMARI",
    "kind": "game",
@@ -3063,7 +5318,7 @@
   },
   {
    "id": "orbitals",
-   "name": "Orbitals: Deluxe Edition",
+   "name": "Orbitals",
    "kind": "game",
    "genres": [
     "Action",
@@ -3104,6 +5359,20 @@
      "saleEnds": "2026-12-11T07:59:59Z",
      "id": "nin-70070000036529",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Orbitals - Nintendo Switch 2 Edition",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/orbitals-nintendo-switch-2-edition/-/A-1012015066",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_fe8f4e73-e5d4-4cad-a940-8feb5f47ecf1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012015066",
+     "kind": "game"
     }
    ]
   },
@@ -3135,6 +5404,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000109838",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Order of the Sinking Star - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/order-of-the-sinking-star-nintendo-switch-2/-/A-1015450779",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_ac99b6a8-825c-49f9-90f8-2134f6cca2c3?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1015450779",
      "kind": "game"
     }
    ]
@@ -3205,7 +5488,7 @@
   },
   {
    "id": "pac-man-world-2-re-pac",
-   "name": "PAC-MAN WORLD 2 Re-PAC Deluxe Edition",
+   "name": "PAC-MAN WORLD 2 Re-PAC",
    "kind": "game",
    "genres": [
     "Action",
@@ -3218,6 +5501,20 @@
    "players": "2+",
    "rating": "Everyone 10+",
    "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "PAC-MAN WORLD 2 Re-PAC - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/pac-man-world-2-re-pac-nintendo-switch-2/JXWPJ448QG",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/3bfef06b-ed79-4716-ab68-57a53ac314c4.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6642753",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -3377,7 +5674,7 @@
   },
   {
    "id": "pragmata",
-   "name": "PRAGMATA Deluxe Edition",
+   "name": "PRAGMATA",
    "kind": "game",
    "genres": [
     "Action",
@@ -3392,6 +5689,20 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "PRAGMATA - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/pragmata-nintendo-switch-2/J7CXZVPX34",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d1da45d1-cee1-4c61-b0d1-737cf317be97.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6667599",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "PRAGMATA Deluxe Edition",
@@ -3404,6 +5715,80 @@
      "note": null,
      "saleEnds": "2026-12-07T07:59:59Z",
      "id": "nin-70070000032339",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "PRAGMATA - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/pragmata-nintendo-switch-2/-/A-95155290",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_70d5c757-9fe6-4ed9-bc7f-4634d8e5b663?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95155290",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "puyo-puyo-tetris-2s",
+   "name": "Puyo Puyo Tetris 2S",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Puzzle"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b6c903ebe0c04d95995b39f7073ee93d_1024",
+   "description": null,
+   "publisher": "SEGA",
+   "release": "2025-06-05T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Puyo Puyo Tetris 2S - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.target.com/p/puyo-puyo-tetris-2s-nintendo-switch-2/-/A-94721555",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_893a6dcb-ddf1-4e77-a627-7847474047b5?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94721555",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Puyo Puyo Tetris 2S - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/puyo-puyo-tetris-2s-nintendo-switch-2/J7JHG52GHR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d11abc61-923f-483a-9637-992dc631f516.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6630959",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Puyo Puyo™ Tetris® 2S",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/puyo-puyo-tetris-2s-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b6c903ebe0c04d95995b39f7073ee93d_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000095330",
      "kind": "game"
     }
    ]
@@ -3441,7 +5826,7 @@
   },
   {
    "id": "raidou-remastered-the-mystery-of-the-soulless-army",
-   "name": "RAIDOU Remastered: The Mystery of the Soulless Army - Digital Deluxe Edition",
+   "name": "Raidou: Remastered - The Mystery of the Soulless Army",
    "kind": "game",
    "genres": [
     "Action",
@@ -3469,6 +5854,110 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000027548",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Raidou: Remastered - The Mystery of the Soulless Army - Nintendo Switch 2",
+     "price": 36.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-2/-/A-94725269",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9c8f69cf-f4b5-41e0-bc72-f5a5c6536e30?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-94725269",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "rayman-legends-retold",
+   "name": "Rayman Legends Retold",
+   "kind": "game",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d658361593264e1c9e5f4bc65d91efe4_1024",
+   "description": null,
+   "publisher": "Ubisoft",
+   "release": "2026-12-03T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "RAYMAN LEGENDS RETOLD - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/rayman-legends-retold-nintendo-switch-2/-/A-1011839194",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b9db0343-8b16-49ad-b5b7-c9dd855cde9f?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011839194",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Rayman Legends Retold",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d658361593264e1c9e5f4bc65d91efe4_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000111542",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "reanimal",
+   "name": "REANIMAL",
+   "kind": "game",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/372a7c34b0b24a7e857a65e71d5118f0_1024",
+   "description": null,
+   "publisher": "THQ Nordic",
+   "release": "2026-02-13T00:00:00.000Z",
+   "players": "2+",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "REANIMAL - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/reanimal-nintendo-switch-2/J3L7FXTRPL",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0c0e181a-3a72-497c-b9d0-d1ae61e14b91.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6642613",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "REANIMAL",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/reanimal-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/372a7c34b0b24a7e857a65e71d5118f0_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000109876",
      "kind": "game"
     }
    ]
@@ -3501,6 +5990,67 @@
      "saleEnds": "2026-12-01T07:59:59Z",
      "id": "nin-70050000058247",
      "kind": "dlc"
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-requiem",
+   "name": "Resident Evil Requiem",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ad1ef198accf4d079b0a5dde3215f533_1024",
+   "description": "Survive the next chapter of horror in Resident Evil Requiem for Nintendo Switch 2, delivering intense action, atmosphere, and classic survival gameplay.",
+   "publisher": "CAPCOM",
+   "release": "2026-02-27T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Resident Evil Requiem - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/resident-evil-requiem-nintendo-switch-2/J7CXZVPXJ5",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/be8bef71-05c6-4aba-ac4a-ae03d78f68f7.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6663823",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Resident Evil Requiem - Nintendo Switch 2 (Digital)",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/resident-evil-requiem-nintendo-switch-2-digital/-/A-95191263",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_0d399f5b-f500-4b61-920b-ff7da2c2d47f?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95191263",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Resident Evil Requiem",
+     "price": 69.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/resident-evil-requiem-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ad1ef198accf4d079b0a5dde3215f533_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000101675",
+     "kind": "game"
     }
    ]
   },
@@ -3562,6 +6112,65 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000099153",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "rudolph-the-red-nosed-reindeer",
+   "name": "Rudolph the Red-Nosed Reindeer: Holiday Play Edition",
+   "kind": "game",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d739cf57ab56469087c28db673fe70ae_1024",
+   "description": null,
+   "publisher": "Game Mill",
+   "release": "2026-10-16T00:00:00.000Z",
+   "players": "2+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Rudolph the Red-Nosed Reindeer: Holiday Play Edition - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/rudolph-the-red-nosed-reindeer-holiday-play-edition-nintendo-switch-2/-/A-1012938572",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e74d7299-daf0-4376-8e2f-ca4bff8e2c59?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012938572",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Rudolph the Red-Nosed Reindeer: Holiday Play Edition - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/rudolph-the-red-nosed-reindeer-holiday-play-edition-nintendo-switch-2/J3GW3LGYQX",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/469e35cf-430e-40fe-93d6-eaf6e320b8d4.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6692788",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Rudolph the Red-Nosed Reindeer - Holiday Play Edition",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/rudolph-the-red-nosed-reindeer-holiday-play-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d739cf57ab56469087c28db673fe70ae_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000118207",
      "kind": "game"
     }
    ]
@@ -3675,6 +6284,34 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Shinobi: Art of Vengeance Deluxe Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 44.99,
+     "url": "https://www.target.com/p/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/-/A-1012277440",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9ac3946f-db70-465a-98d6-c698ffb328fe?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012277440",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Shinobi: Art of Vengeance Deluxe Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 44.99,
+     "url": "https://www.bestbuy.com/product/shinobi-art-of-vengeance-deluxe-edition-nintendo-switch-2/J7JHG52GZ6",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1f91e22e-e77b-445e-abd7-ce6a2f39a91b.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6684292",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "SHINOBI: Art of Vengeance",
@@ -3738,6 +6375,34 @@
    "rating": "Everyone",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Snoopy & The Great Mystery Club Deluxe Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 35.99,
+     "url": "https://www.target.com/p/snoopy-38-the-great-mystery-club-deluxe-edition-nintendo-switch-2/-/A-95077961",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_8ace490e-edb2-4644-857e-07c309499a90?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95077961",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Snoopy & The Great Mystery Club - Deluxe Edition - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/snoopy-the-great-mystery-club-deluxe-edition-nintendo-switch-2/J3GW3LGY8G",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e5ccc37d-b071-46ca-8047-55bb90e32008.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6669715",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Snoopy & The Great Mystery Club",
@@ -3786,8 +6451,186 @@
    ]
   },
   {
+   "id": "snowrunner",
+   "name": "SnowRunner",
+   "kind": "game",
+   "genres": [
+    "Simulation"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/974c358a683e4105b595fe8342214b56_1024",
+   "description": null,
+   "publisher": "Focus Entertainment",
+   "release": "2026-06-09T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "SnowRunner - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/snowrunner-nintendo-switch-2/J3GWC56XR6",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/aa7b75d1-f992-4987-ab77-31817c8cfd01.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6676603",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "SnowRunner - Nintendo Switch 2",
+     "price": 36.49,
+     "regPrice": null,
+     "url": "https://www.target.com/p/nintendo-snowrunner-switch-2/-/A-1010889312",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_cf88706f-2b85-468a-9baa-7f7378b95699?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1010889312",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "SnowRunner",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/snowrunner-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/974c358a683e4105b595fe8342214b56_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000116152",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "sonic-frontiers-definitive-edition",
+   "name": "Sonic Frontiers Definitive Edition",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dfb9300641c443229d029cf47e83d389_1024",
+   "description": null,
+   "publisher": "SEGA",
+   "release": "2026-06-23T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Sonic Frontiers Definitive Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 36.99,
+     "url": "https://www.target.com/p/sonic-frontiers-definitive-edition-nintendo-switch-2/-/A-1011165389",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e4bfe2c5-1f12-41e4-905d-9df335677868?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011165389",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Sonic Frontiers Definitive Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/sonic-frontiers-definitive-edition-nintendo-switch-2/J7JHG52GZ8",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/3a983034-f3cd-4d33-8626-bbbda4c4e82f.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6681498",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Sonic Frontiers - Definitive Edition",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/sonic-frontiers-definitive-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dfb9300641c443229d029cf47e83d389_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000108238",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "sonic-racing-crossworlds",
+   "name": "Sonic Racing: CrossWorlds",
+   "kind": "game",
+   "genres": [
+    "Racing"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1bf48f35549e4902818989db38174071_1024",
+   "description": null,
+   "publisher": "SEGA",
+   "release": "2025-12-03T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Sonic Racing: CrossWorlds Launch Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/sonic-racing-crossworlds-launch-edition-nintendo-switch-2/J7JHG52GKJ",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4b6adda1-0894-47d0-bcfe-365a2240773b.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6668958",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Sonic Racing: CrossWorlds - Nintendo Switch 2 Edition (Digital)",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/sonic-racing-crossworlds-nintendo-switch-2-edition-digital/-/A-1009708084",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_fc968fe1-0aaf-4d16-8cac-9e729906c383?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1009708084",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Sonic Racing: CrossWorlds - Nintendo Switch™ 2 Edition",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-nintendo-switch-2-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1bf48f35549e4902818989db38174071_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000104137",
+     "kind": "game"
+    }
+   ]
+  },
+  {
    "id": "sonic-x-shadow-generations",
-   "name": "SONIC X SHADOW GENERATIONS",
+   "name": "Sonic x Shadow Generations",
    "kind": "game",
    "genres": [
     "Action"
@@ -3799,6 +6642,34 @@
    "players": "Single player",
    "rating": "Everyone 10+",
    "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Sonic x Shadow Generations - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 36.99,
+     "url": "https://www.target.com/p/sonic-x-shadow-generations-nintendo-switch-2/-/A-94721554",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_4be7eaae-3fc6-49fc-9f75-c5d7e76b02a1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94721554",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Sonic X Shadow Generations - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/sonic-x-shadow-generations-nintendo-switch-2/J7JHG52GHG",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/817c0e8f-29a9-4e53-88fe-b49806e569b9.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6630962",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -3939,6 +6810,20 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Splatoon Raiders - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/splatoon-raiders-nintendo-switch-2/-/A-1011139211",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_cad1d2ba-eb99-49a6-8c48-4250da488ae1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1011139211",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Splatoon™ Raiders",
@@ -3972,6 +6857,48 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Split Fiction - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/split-fiction-nintendo-switch-2/-/A-94716268",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_9d0b5129-aa2e-43a7-bf2a-16fb4c27bb8e?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": "Download code in box",
+     "id": "tgt-94716268",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Split Fiction Standard Edition - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/split-fiction-standard-edition-nintendo-switch-2/J7CYFSSHZK",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/8fe7fcfb-5a63-4cb5-be07-b447b03652ad.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6631377",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Split Fiction Standard Edition - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/split-fiction-standard-edition-nintendo-switch-2/J7CYF9PCCR",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e459fde0-38b5-46cd-83e8-04bf6dd83737.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6694672",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Split Fiction",
@@ -3984,6 +6911,51 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000097434",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "spongebob-squarepants-titans-of-the-tide",
+   "name": "SpongeBob SquarePants: Titans of the Tide",
+   "kind": "game",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8b650738b0bb4cff8743610851202e93_1024",
+   "description": null,
+   "publisher": "THQ Nordic",
+   "release": "2025-11-18T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "SpongeBob SquarePants: Titans of the Tide - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/spongebob-squarepants-titans-of-the-tide-nintendo-switch-2/J3L7FXTR6J",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4434ec89-4b91-4457-a2b7-4735f0f0b7c7.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6642604",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "SpongeBob SquarePants: Titans of the Tide",
+     "price": 39.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/spongebob-squarepants-titans-of-the-tide-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8b650738b0bb4cff8743610851202e93_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000101927",
      "kind": "game"
     }
    ]
@@ -4017,6 +6989,20 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Star Fox - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/star-fox-nintendo-switch-2-digital/-/A-1011162746",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_946fc128-3b08-4244-9847-84fac1562832?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1011162746",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Star Fox™",
@@ -4029,6 +7015,66 @@
      "note": "Not on sale at Nintendo right now, shown for comparison",
      "saleEnds": null,
      "id": "nin-70010000123167",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "star-wars-outlaws",
+   "name": "Star Wars Outlaws GOLD Edition",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Shooting"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f8ae0ff7d72412b96d9bd5b47ad2063_1024",
+   "description": null,
+   "publisher": "Ubisoft",
+   "release": "2025-09-04T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Star Wars Outlaws GOLD Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.target.com/p/star-wars-outlaws-gold-edition-nintendo-switch-2/-/A-94737389",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_99ef60d8-4e14-49bf-98e2-898d1934e62e?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94737389",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Star Wars Outlaws Gold Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/star-wars-outlaws-gold-edition-nintendo-switch-2/J3ZY37H9JP",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/b80417df-6da2-43ac-9632-3cc0eb39d45a.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6632322",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Star Wars Outlaws Gold Edition",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/star-wars-outlaws-gold-edition-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f8ae0ff7d72412b96d9bd5b47ad2063_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000095790",
      "kind": "game"
     }
    ]
@@ -4160,7 +7206,7 @@
   },
   {
    "id": "story-of-seasons-grand-bazaar",
-   "name": "STORY OF SEASONS: Grand Bazaar",
+   "name": "Story of Seasons: Grand Bazaar",
    "kind": "game",
    "genres": [
     "Action",
@@ -4175,6 +7221,20 @@
    "rating": "Everyone",
    "offers": [
     {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Story of Seasons: Grand Bazaar - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/story-of-seasons-grand-bazaar-nintendo-switch-2/J3R84YL9H4",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/3e89b511-e3d7-4e84-b5db-0363cf577718.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6628383",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "STORY OF SEASONS: Grand Bazaar – Nintendo Switch™ 2 Edition",
@@ -4187,6 +7247,20 @@
      "note": null,
      "saleEnds": "2026-12-01T07:59:59Z",
      "id": "nin-70010000097148",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Story of Seasons: Grand Bazaar - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/story-of-seasons-grand-bazaar-nintendo-switch-2/-/A-94711026",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_f5420645-b55c-4e3d-8f01-7ee41964dd92?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-94711026",
      "kind": "game"
     }
    ]
@@ -4218,6 +7292,20 @@
      "note": null,
      "saleEnds": "2026-12-07T07:59:59Z",
      "id": "nin-70070000027440",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Street Fighter 6 Years 1-2 Fighters Edition - Nintendo Switch 2 (Digital)",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/street-fighter-6-years-1-2-fighters-edition-nintendo-switch-2-digital/-/A-94727471",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_dbdeb766-5a24-4e39-b3ae-19c3f8154706?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-94727471",
      "kind": "game"
     }
    ]
@@ -4344,6 +7432,62 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.target.com/p/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv/-/A-94694196",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b4b4e39b-1ff1-4c11-81b9-055a9da9e931?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94694196",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Super Mario Party Jamboree - Nintendo Switch 2 + Jamboree TV (Digital)",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.target.com/p/super-mario-party-jamboree-jamboree-tv-nintendo-switch-2-digital/-/A-94863259",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_032b6050-2da7-40a9-b695-e9129bd84678?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94863259",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV - Nintendo Switch 2",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.bestbuy.com/product/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-nintendo-switch-2/J7GSL5JVYY",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/2029db42-1f95-4ad1-bd34-1417e4e04809.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6414093",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV - Nintendo Switch 2 [Digital]",
+     "price": 59.99,
+     "regPrice": 79.99,
+     "url": "https://www.bestbuy.com/product/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-nintendo-switch-2-digital/JCQ6HK5R68",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f1367000-c612-4b7d-95c5-fe05b6d2fa4b.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6636845",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Super Mario Party™ Jamboree – Nintendo Switch™ 2 Edition + Jamboree TV",
@@ -4388,12 +7532,26 @@
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70010000130093",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Supermarket Simulator - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/supermarket-simulator-nintendo-switch-2/-/A-1012856138",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_809dfdba-a6c7-4260-bb45-25011b73fffe?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012856138",
+     "kind": "game"
     }
    ]
   },
   {
    "id": "tales-of-arise-beyond-the-dawn",
-   "name": "Tales of ARISE - Beyond the Dawn Premium Edition",
+   "name": "Tales of Arise: Beyond The Dawn",
    "kind": "game",
    "genres": [
     "Action",
@@ -4420,12 +7578,26 @@
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000034260",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Tales of Arise: Beyond The Dawn - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/tales-of-arise-beyond-the-dawn-nintendo-switch-2/-/A-95267909",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_d9707944-0c5f-47df-acb7-5e2cdd8a7752?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95267909",
+     "kind": "game"
     }
    ]
   },
   {
    "id": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants",
-   "name": "Teenage Mutant Ninja Turtles Arcade: Wrath of The Mutants - Ninja Edition",
+   "name": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition",
    "kind": "game",
    "genres": [
     "Action"
@@ -4452,6 +7624,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.target.com/p/teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-nintendo-switch-2/-/A-1013236780",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_cd89975b-f687-420f-9c03-dde420db1181?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1013236780",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition - Nintendo Switch 2",
+     "price": 19.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-nintendo-switch-2/J3R8F4W3ZP",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7abad7c4-11c5-49ed-8b6e-82a4fd2d552e.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6690623",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of The Mutants - Ninja Edition",
@@ -4464,6 +7664,111 @@
      "note": "Not on sale at Nintendo right now, shown for comparison",
      "saleEnds": null,
      "id": "nin-70010000112382",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "teenage-mutant-ninja-turtles-splintered-fate-legendary-edition",
+   "name": "Teenage Mutant Ninja Turtles Splintered Fate Legendary Edition",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7387592b-199d-4b9e-b327-307a5194e800.png;maxHeight=500;maxWidth=500;format=webp",
+   "description": null,
+   "publisher": "Super Evil Mega",
+   "release": "2025-12-16T00:00:00.000Z",
+   "players": "4+",
+   "rating": "Everyone 10+",
+   "offers": [
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Teenage Mutant Ninja Turtles Splintered Fate Legendary Edition - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/teenage-mutant-ninja-turtles-splintered-fate-legendary-edition-nintendo-switch-2/J3GWGV53PK",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7387592b-199d-4b9e-b327-307a5194e800.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6687866",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Teenage Mutant Ninja Turtles Splintered Fate Legendary Edition - Nintendo Switch 2",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/teenage-mutant-ninja-turtles-splintered-fate-legendary-edition-nintendo-switch-2/-/A-1012856127",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_55e8972a-d519-4e33-b8f4-e4410edbd505?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012856127",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "the-adventures-of-elliot-the-millennium-tales",
+   "name": "The Adventures of Elliot: The Millennium Tales",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Role playing"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116884/92db9e8397161aa90889e090c0d0b2de9878959812ab0461c5547d69d9a92a94",
+   "description": null,
+   "publisher": "SQUARE ENIX",
+   "release": "2026-06-18T00:00:00.000Z",
+   "players": "2+",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Adventures of Elliot: The Millennium Tales - Nintendo Switch 2",
+     "price": 44.99,
+     "regPrice": 59.99,
+     "url": "https://www.target.com/p/the-adventures-of-elliot-the-millennium-tales-nintendo-switch-2/-/A-1009713741",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_344f529d-c3f7-448c-9f76-09c894cb70ce?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1009713741",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "The Adventures of Elliot: The Millennium Tales - Nintendo Switch 2",
+     "price": 44.99,
+     "regPrice": 59.99,
+     "url": "https://www.bestbuy.com/product/the-adventures-of-elliot-the-millennium-tales-nintendo-switch-2/JXL9RG8PT9",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/78d02dd7-be51-4f1f-90eb-ee82b57dca3f.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6671323",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "The Adventures of Elliot: The Millennium Tales",
+     "price": 59.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/the-adventures-of-elliot-the-millennium-tales-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116884/92db9e8397161aa90889e090c0d0b2de9878959812ab0461c5547d69d9a92a94",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000116884",
      "kind": "game"
     }
    ]
@@ -4502,7 +7807,7 @@
   },
   {
    "id": "the-crew-motorfest",
-   "name": "The Crew Motorfest Deluxe Edition",
+   "name": "The Crew Motorfest",
    "kind": "game",
    "genres": [
     "Racing",
@@ -4515,6 +7820,34 @@
    "players": "Single player",
    "rating": "Teen",
    "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Crew Motorfest - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/the-crew-motorfest-nintendo-switch-2/-/A-1012539313",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_82520941-9565-4945-933f-e65fafadece1?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012539313",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "THE CREW MOTORFEST - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/the-crew-motorfest-nintendo-switch-2/J3ZY37H949",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f3beb558-a37a-40ac-ba0f-2c51193a4574.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6685904",
+     "kind": "game"
+    },
     {
      "retailer": "Nintendo eShop",
      "format": "digital",
@@ -4576,6 +7909,20 @@
      "saleEnds": "2026-12-18T07:59:59Z",
      "id": "nin-70010000107122",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Disney Afternoon Collection - Nintendo Switch 2",
+     "price": 34.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/the-disney-afternoon-collection-nintendo-switch-2/-/A-95234399",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_eba95b01-1db8-4d90-b7c8-97fbac517096?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95234399",
+     "kind": "game"
     }
    ]
   },
@@ -4608,6 +7955,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000038015",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "The Elder Scrolls IV: Oblivion Remastered - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/the-elder-scrolls-iv-oblivion-remastered-nintendo-switch-2/-/A-1013255582",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_78646ab5-14de-48c6-8aba-5328a6419378?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1013255582",
      "kind": "game"
     }
    ]
@@ -4844,6 +8205,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Rogue Prince of Persia Immortal Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 36.99,
+     "url": "https://www.target.com/p/the-rogue-prince-of-persia-immortal-edition-nintendo-switch-2/-/A-95077954",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_b83b3547-4d91-4b21-890e-693e982db7c3?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95077954",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Rogue Prince of Persia - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 26.99,
+     "url": "https://www.target.com/p/the-rogue-prince-of-persia-nintendo-switch-2/-/A-95077947",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_51febad9-4893-4281-a114-5f06554a442a?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95077947",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "The Rogue Prince of Persia™",
@@ -4951,6 +8340,34 @@
      "kind": "game"
     },
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "The Walking Dead: Streets of Survival Deluxe Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.target.com/p/the-walking-dead-streets-of-survival-deluxe-edition-nintendo-switch-2/-/A-1012886385",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_27c93418-5bd6-4a90-bd8e-9e9f9e4153af?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012886385",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "The Walking Dead: Streets of Survival Deluxe Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.bestbuy.com/product/the-walking-dead-streets-of-survival-deluxe-edition-nintendo-switch-2/J3R8F4W355",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/bf1fb640-f08e-428c-b45d-9af08fda7e1d.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6688398",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "The Walking Dead: Streets of Survival",
@@ -5026,12 +8443,26 @@
      "saleEnds": "2026-11-30T07:59:59Z",
      "id": "nin-70010000101000",
      "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "TOKYO SCRAMBLE - Nintendo Switch 2 (Digital)",
+     "price": 29.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/tokyo-scramble-nintendo-switch-2-digital/-/A-95267915",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_c1392e2f-d21a-4e85-87c3-44a793014982?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95267915",
+     "kind": "game"
     }
    ]
   },
   {
-   "id": "tony-hawk-s-pro-skater-3-4",
-   "name": "Tony Hawk's Pro Skater 3 + 4 - Digital Deluxe Edition",
+   "id": "tony-hawks-pro-skater-3-4",
+   "name": "Tony Hawk's Pro Skater 3 + 4",
    "kind": "game",
    "genres": [
     "Action",
@@ -5057,6 +8488,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000028043",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Tony Hawk's Pro Skater 3 + 4 - Standard Edition - Nintendo Switch 2 (Digital)",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/tony-hawk-39-s-pro-skater-3-4-standard-edition-nintendo-switch-2-digital/-/A-95219986",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_a5e6b6c0-9fcf-45d4-a446-de3002b38132?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95219986",
      "kind": "game"
     }
    ]
@@ -5088,6 +8533,20 @@
      "source": "Amazon store page",
      "note": "Amazon Black Friday Deal",
      "id": "amz-B0H8ZY557G",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Tormented Souls 2 - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/tormented-souls-2-nintendo-switch-2/-/A-1012616003",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e8aa39e1-c726-46d8-a375-1dea21d8138d?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-1012616003",
      "kind": "game"
     },
     {
@@ -5171,7 +8630,7 @@
   },
   {
    "id": "two-point-museum",
-   "name": "Two Point Museum: Explorer Edition",
+   "name": "Two Point Museum Explorer Edition",
    "kind": "game",
    "genres": [
     "Simulation"
@@ -5196,6 +8655,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000030448",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Two Point Museum Explorer Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/two-point-museum-explorer-edition-nintendo-switch-2/-/A-95046820",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_e28b5364-545b-4e07-8bd8-a0252589ef87?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95046820",
      "kind": "game"
     }
    ]
@@ -5372,6 +8845,34 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/virtua-fighter-5-r-e-v-o-world-stage-30th-anniversary-edition-nintendo-switch-2/-/A-1009494012",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_ab0b68b2-ce40-4fbf-9b69-9c59b7377f99?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1009494012",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/virtua-fighter-5-r-e-v-o-world-stage-30th-anniversary-edition-nintendo-switch-2/J7JHG52GKQ",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/2b5a897d-c6c1-4975-b027-bc4634f6f4d0.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6670801",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition",
@@ -5384,6 +8885,52 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000033703",
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "id": "wanderstop",
+   "name": "Wanderstop",
+   "kind": "game",
+   "genres": [
+    "Adventure",
+    "Simulation"
+   ],
+   "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114424/3ed88b02c19da4d1ba6d927f10399790ab9376ffeb385ce9d2dc8ce7eed36052",
+   "description": null,
+   "publisher": "Annapurna Interactive",
+   "release": "2026-06-23T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Teen",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Wanderstop - Nintendo Switch 2",
+     "price": 39.99,
+     "regPrice": 49.99,
+     "url": "https://www.target.com/p/wanderstop-nintendo-switch-2/-/A-1011617466",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_7c66e2a9-4599-4fd0-b247-51d07a1a61a2?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1011617466",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Wanderstop",
+     "price": 24.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/wanderstop-switch-2/",
+     "img": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114424/3ed88b02c19da4d1ba6d927f10399790ab9376ffeb385ce9d2dc8ce7eed36052",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000114424",
      "kind": "game"
     }
    ]
@@ -5414,6 +8961,34 @@
      "source": "Amazon store page",
      "note": "Amazon Black Friday Deal",
      "id": "amz-B0HD3BZY1Z",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Warrior Cats: Clans of the Forest Feral Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.target.com/p/warrior-cats-clans-of-the-forest-feral-edition-nintendo-switch-2/-/A-1012970856",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_a1b4d49c-5d9d-4a9d-bad2-ef9b37fa6dca?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012970856",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Warrior Cats: Clans of the Forest Feral Edition - Nintendo Switch 2",
+     "price": 29.99,
+     "regPrice": 39.99,
+     "url": "https://www.bestbuy.com/product/warrior-cats-clans-of-the-forest-feral-edition-nintendo-switch-2/J3R8F4W82W",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/a4ce9e74-9623-4d81-bffa-4159ed4c1a3a.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6688449",
      "kind": "game"
     },
     {
@@ -5466,7 +9041,7 @@
   },
   {
    "id": "wwe-2k26",
-   "name": "WWE 2K26 Standard Edition",
+   "name": "WWE 2K26",
    "kind": "game",
    "genres": [
     "Fighting",
@@ -5491,6 +9066,34 @@
      "source": "Amazon store page",
      "note": "Amazon Black Friday Deal",
      "id": "amz-B0GKR53JKK",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "WWE 2K26 - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 29.99,
+     "url": "https://www.target.com/p/wwe-2k26-nintendo-switch-2/-/A-95228711",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_8a8f8b44-199c-4039-9afb-653d2515e2b4?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-95228711",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "WWE 2K26 - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 34.99,
+     "url": "https://www.bestbuy.com/product/wwe-2k26-nintendo-switch-2/JXHY5RH4XL",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/f2692c9b-c6dc-4159-876d-ba6ebb769b25.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6670674",
      "kind": "game"
     },
     {
@@ -5526,6 +9129,34 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition (Digital)",
+     "price": 48.99,
+     "regPrice": 69.99,
+     "url": "https://www.target.com/p/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition/-/A-1012015081",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_70dfc121-f21a-48ce-b253-71d0bfb65e79?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012015081",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 [Digital]",
+     "price": 48.99,
+     "regPrice": 69.99,
+     "url": "https://www.bestbuy.com/product/xenoblade-chronicles-definitive-edition-nintendo-switch-2-digital/JCQ6H4JLZ9",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/269e18a1-6a3d-4102-81f5-c3920e2ce03f.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6681801",
+     "kind": "game"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Xenoblade Chronicles™: Definitive Edition – Nintendo Switch™ 2 Edition",
@@ -5558,6 +9189,34 @@
    "rating": "Teen",
    "offers": [
     {
+     "retailer": "Target",
+     "format": "digital",
+     "title": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition Upgrade Pack (Digital)",
+     "price": 6.99,
+     "regPrice": 9.99,
+     "url": "https://www.target.com/p/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-upgrade-pack/-/A-1012015063",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_cdc2483a-e6ad-4cab-8161-0bfac62015d2?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-1012015063",
+     "kind": "upgrade"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "digital",
+     "title": "Xenoblade Chronicles: Definitive Edition – Upgrade Pack - Nintendo Switch 2 [Digital]",
+     "price": 6.99,
+     "regPrice": 9.99,
+     "url": "https://www.bestbuy.com/product/xenoblade-chronicles-definitive-edition-upgrade-pack-nintendo-switch-2-digital/JCQ6H4JL4W",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/269e18a1-6a3d-4102-81f5-c3920e2ce03f.jpg;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6681804",
+     "kind": "upgrade"
+    },
+    {
      "retailer": "Nintendo eShop",
      "format": "digital",
      "title": "Xenoblade Chronicles™: Definitive Edition – Nintendo Switch™ 2 Edition Upgrade Pack",
@@ -5571,6 +9230,66 @@
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70050000074839",
      "kind": "upgrade"
+    }
+   ]
+  },
+  {
+   "id": "yakuza-0-directors-cut",
+   "name": "Yakuza 0 Directors Cut",
+   "kind": "game",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/881ba979a1bd4eb48468afaae9198ce0_1024",
+   "description": null,
+   "publisher": "SEGA",
+   "release": "2025-06-05T00:00:00.000Z",
+   "players": "Single player",
+   "rating": "Mature",
+   "offers": [
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Yakuza 0 Directors Cut - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 36.99,
+     "url": "https://www.target.com/p/yakuza-0-directors-cut-nintendo-switch-2/-/A-94721556",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_a55ca173-e158-483b-b1e1-7299bf885e94?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target deals",
+     "note": null,
+     "id": "tgt-94721556",
+     "kind": "game"
+    },
+    {
+     "retailer": "Best Buy",
+     "format": "physical",
+     "title": "Yakuza 0 Director’s Cut - Nintendo Switch 2",
+     "price": 24.99,
+     "regPrice": 49.99,
+     "url": "https://www.bestbuy.com/product/yakuza-0-directors-cut-nintendo-switch-2/J7JHG52GQH",
+     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d9593643-2b27-4067-ac78-6badf8eb91c7.png;maxHeight=500;maxWidth=500;format=webp",
+     "inStock": true,
+     "source": "Best Buy deals",
+     "note": null,
+     "id": "bby-6630960",
+     "kind": "game"
+    },
+    {
+     "retailer": "Nintendo eShop",
+     "format": "digital",
+     "title": "Yakuza 0 Director's Cut",
+     "price": 49.99,
+     "regPrice": null,
+     "url": "https://www.nintendo.com/us/store/products/yakuza-0-directors-cut-switch-2/",
+     "img": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/881ba979a1bd4eb48468afaae9198ce0_1024",
+     "inStock": true,
+     "source": "Nintendo eShop (regular price, not on sale)",
+     "note": "Not on sale at Nintendo right now, shown for comparison",
+     "saleEnds": null,
+     "id": "nin-70010000095215",
+     "kind": "game"
     }
    ]
   },
@@ -5608,7 +9327,7 @@
   },
   {
    "id": "yakuza-kiwami-3-dark-ties",
-   "name": "Yakuza Kiwami 3 & Dark Ties Deluxe Edition",
+   "name": "Yakuza Kiwami 3 & Dark Ties",
    "kind": "game",
    "genres": [
     "Action",
@@ -5634,6 +9353,20 @@
      "note": null,
      "saleEnds": "2026-12-03T07:59:59Z",
      "id": "nin-70070000030873",
+     "kind": "game"
+    },
+    {
+     "retailer": "Target",
+     "format": "physical",
+     "title": "Yakuza Kiwami 3 & Dark Ties - Nintendo Switch 2",
+     "price": 45.99,
+     "regPrice": null,
+     "url": "https://www.target.com/p/yakuza-kiwami-3-38-dark-ties-nintendo-switch-2/-/A-95004144",
+     "img": "https://target.scene7.com/is/image/Target/GUEST_fb54b994-5a78-4f0f-9cda-4cc8c629dd42?wid=500&hei=500&qlt=80&fmt=webp",
+     "inStock": true,
+     "source": "Target (regular price, not on sale)",
+     "note": "Not on sale at Target right now, shown for comparison",
+     "id": "tgt-95004144",
      "kind": "game"
     }
    ]

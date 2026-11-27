@@ -1,6 +1,6 @@
 name: Deploy site
 
-# Rebuilds data.json (live Nintendo eShop prices) and publishes index.html + data.json to GitHub Pages.
+# Rebuilds data.json (live Nintendo eShop + Target prices) and publishes index.html + data.json to GitHub Pages.
 on:
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh Nintendo eShop prices
+      - name: Refresh Nintendo eShop + Target prices
         # If Nintendo's index is unreachable, keep the committed data.json instead of failing the deploy.
         run: python build_data.py || echo "::warning::build_data.py failed; deploying committed data.json"
       - name: Assemble site
