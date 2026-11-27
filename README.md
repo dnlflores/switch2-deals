@@ -31,6 +31,7 @@ Amazon and Walmart prices are snapshots: to update them, re-scrape and replace t
 
 ## Hosted copy
 Live at **https://dnlflores.github.io/switch2-deals/** (GitHub Pages, repo `dnlflores/switch2-deals`).
+The dnlflores.github.io user site no longer has a custom domain (danielflores.xyz is served by Cloudflare), so project sites aren't redirected there.
 `.github/workflows/pages.yml` publishes only `index.html` + `data.json`. It runs on every push to `main`
 and daily at 8am Eastern, rebuilding Nintendo eShop prices first. To redeploy by hand:
 `gh workflow run "Deploy site" -R dnlflores/switch2-deals`. The refresh button only appears on localhost.
