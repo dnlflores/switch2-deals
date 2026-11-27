@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T17:08:37+00:00",
+ "generated": "2026-11-27T17:14:11+00:00",
  "sources": [
   {
    "name": "Amazon store page (Switch 2 items)",
@@ -22,7 +22,7 @@
   {
    "name": "Nintendo eShop sales & deals",
    "url": "https://www.nintendo.com/us/store/sales-and-deals/",
-   "checked": "2026-11-27 12:08",
+   "checked": "2026-11-27 17:14 UTC",
    "how": "live from nintendo.com search index"
   }
  ],

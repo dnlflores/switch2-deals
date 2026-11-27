@@ -265,6 +265,7 @@ const RET = {
   "Nintendo eShop": {color:"var(--nintendo)", short:"eShop"},
 };
 const RET_ORDER = ["Amazon","Walmart","Nintendo eShop"];
+const IS_LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
 const KIND_LABEL = {game:"Games & bundles", upgrade:"Switch 2 upgrade packs", dlc:"DLC & add-ons"};
 const DEFAULT_FILTERS = {q:"", genres:[], retailers:[], format:"any", kinds:["game","upgrade"], maxPrice:null, minDisc:0, saleOnly:false, inStock:false, multi:false, sort:"disc"};
 let DATA = null, GAMES = [], BYID = {}, OFFER = {};
@@ -638,7 +639,7 @@ function viewCart(){
 function footer(){
   return `<b>Sources</b> (only Nintendo Switch 2 products are included)
   <ul>${DATA.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a> · checked ${esc(s.checked)} · ${esc(s.how)}</li>`).join("")}</ul>
-  <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">Data built ${esc(new Date(DATA.generated).toLocaleString())}. <button class="btn sm" data-act="refresh">↻ Refresh Nintendo eShop prices</button><span id="refreshMsg"></span></div>`;
+  <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">Data built ${esc(new Date(DATA.generated).toLocaleString())}.${IS_LOCAL ? ` <button class="btn sm" data-act="refresh">↻ Refresh Nintendo eShop prices</button><span id="refreshMsg"></span>` : " Nintendo eShop prices update automatically once a day."}</div>`;
 }
 
 /* ---------- router ---------- */

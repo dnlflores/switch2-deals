@@ -296,7 +296,7 @@ def main() -> int:
             {"name": "IGN: Walmart $30 Switch 2 deals", "url": "https://www.ign.com/articles/walmart-drops-a-whole-bunch-ps5-and-switch-2-games-to-just-30-for-a-limited-time-black-friday-2026",
              "checked": "2026-11-23 (article date)", "how": "Walmart blocked live checks; prices are IGN's"},
             {"name": "Nintendo eShop sales & deals", "url": "https://www.nintendo.com/us/store/sales-and-deals/",
-             "checked": datetime.now().strftime("%Y-%m-%d %H:%M"), "how": "live from nintendo.com search index"},
+             "checked": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "how": "live from nintendo.com search index"},
         ],
         "games": out,
     }
